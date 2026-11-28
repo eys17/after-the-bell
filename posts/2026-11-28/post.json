@@ -1,0 +1,169 @@
+{
+ "kind": "weekly",
+ "brand": "After the Bell",
+ "date": "2026-11-28",
+ "date_label": "Sat 28 Nov 2026",
+ "week_label": "23–27 Nov",
+ "headline": "Huang's return powers a 5.6% surge",
+ "headline_em": "Huang's return",
+ "context": "The S&P 500 had its best week since April 2025, after Nvidia's board brought back Jensen Huang as chief executive.",
+ "indices": {
+  "S&P 500": {
+   "close": 7297.49,
+   "chg": 5.6,
+   "ytd": 6.6
+  },
+  "Nasdaq": {
+   "close": 24129.5,
+   "chg": 6.68
+  },
+  "Dow": {
+   "close": 50774.94,
+   "chg": 5.46
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-11-23",
+   "day": "Mon",
+   "close": 7237.17,
+   "chg": 4.73,
+   "label": "Huang's return sparks tech rebound"
+  },
+  {
+   "date": "2026-11-24",
+   "day": "Tue",
+   "close": 7201.09,
+   "chg": -0.5,
+   "label": "Chipmakers slide after big rally"
+  },
+  {
+   "date": "2026-11-25",
+   "day": "Wed",
+   "close": 7182.78,
+   "chg": -0.25,
+   "label": "Tariffs and inflation hit chips"
+  },
+  {
+   "date": "2026-11-27",
+   "day": "Fri",
+   "close": 7297.49,
+   "chg": 1.6,
+   "label": "AI stocks rebound on Black Friday"
+  }
+ ],
+ "base_close": 6910.31,
+ "sessions": 4,
+ "winners": [
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "chg": 24.85,
+   "why": "No company news. It rose on all four days, and defence peers such as Boeing and Lockheed gained too."
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "chg": 19.99,
+   "why": "No company news. It rose 11% on Monday as AI stocks rallied after Jensen Huang's return to Nvidia."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "chg": 19.88,
+   "why": "Its board reinstated Jensen Huang as boss on Monday. The shares jumped 31% that day, then slipped back."
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "chg": 19.56,
+   "why": "No company news. Chip stocks jumped together on Monday, when it rose 10%."
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "chg": 19.53,
+   "why": "No company news. Optical network stocks bounced back from Wednesday's AI sell-off; it rose 14% on Friday."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "chg": -6.18,
+   "why": "No company news. It fell on three of the four days, while fellow suppliers Align and Cooper rose."
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "chg": -5.33,
+   "why": "Agreed on Monday to buy rival Zscaler in an all-stock deal worth about $43.9B, and fell 9% that day."
+  },
+  {
+   "ticker": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "chg": -5.1,
+   "why": "Profit beat forecasts on Tuesday, but its quarterly sales fell. The shares dropped on all four days."
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "chg": -4.53,
+   "why": "Quarterly sales of $9.4B came in below the $9.48B expected on Tuesday, when the shares fell 4.6%."
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "chg": -3.48,
+   "why": "No company news. Fellow food maker Smucker also fell. Hormel reports its results on 3 December."
+  }
+ ],
+ "stats": {
+  "pct_up": 97,
+  "spx_up_days": 2,
+  "biggest_day_move": {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "date": "2026-11-23",
+   "day": "Monday",
+   "chg": 31.48
+  },
+  "best_sector": [
+   "Tech",
+   7.84
+  ],
+  "worst_sector": [
+   "Utilities",
+   2.1
+  ],
+  "spx_ytd": 6.6
+ },
+ "fun_fact": {
+  "text": "Nvidia added $952 billion in stock market value on Monday alone. That is more than double the old one-day record, set by Microsoft on 30 July 2026.",
+  "source": "https://www.openingbelldailynews.com/p/nvidia-record-one-day-market-value-gain-nov-24-2026",
+  "source_name": "Opening Bell Daily"
+ },
+ "days_title": "A huge Monday, a strong Friday",
+ "numbers_title": "Almost everything went up",
+ "watch": [
+  {
+   "when": "Tue",
+   "title": "Marvell results",
+   "text": "An AI chip maker reports after a bumpy week.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "when": "Wed",
+   "title": "Salesforce results",
+   "text": "The software giant reports after the close.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "when": "Fri",
+   "title": "November jobs report",
+   "text": "The monthly US hiring figures land at 8:30am ET.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "question": "Did Huang's return end the AI sell-off?"
+}

@@ -1,0 +1,99 @@
+{
+ "headline": "Huang's return powers a 5.6% surge",
+ "headline_em": "Huang's return",
+ "context": "The S&P 500 had its best week since April 2025, after Nvidia's board brought back Jensen Huang as chief executive.",
+ "context_source": "https://spectrumlocalnews.com/nys/rochester/business/2026/11/27/stocks-rally-wall-street-best-week-in-over-a-year",
+ "fun_fact": {
+  "text": "Nvidia added $952 billion in stock market value on Monday alone. That is more than double the old one-day record, set by Microsoft on 30 July 2026.",
+  "source": "https://www.openingbelldailynews.com/p/nvidia-record-one-day-market-value-gain-nov-24-2026",
+  "source_name": "Opening Bell Daily"
+ },
+ "days_title": "A huge Monday, a strong Friday",
+ "day_labels": {
+  "2026-11-23": "Huang's return sparks tech rebound",
+  "2026-11-24": "Chipmakers slide after big rally",
+  "2026-11-25": "Tariffs and inflation hit chips",
+  "2026-11-27": "AI stocks rebound on Black Friday"
+ },
+ "numbers_title": "Almost everything went up",
+ "why": {
+  "AXON": {
+   "text": "No company news. It rose on all four days, and defence peers such as Boeing and Lockheed gained too.",
+   "sources": []
+  },
+  "PLTR": {
+   "text": "No company news. It rose 11% on Monday as AI stocks rallied after Jensen Huang's return to Nvidia.",
+   "sources": [
+    "https://www.foreignpolicyjournal.com/2026/11/23/nvidias-jensen-huang-reinstatement-sparks-ai-rally-lifting-palantir-nasdaq-pltr-stock-price-10-6/"
+   ]
+  },
+  "NVDA": {
+   "text": "Its board reinstated Jensen Huang as boss on Monday. The shares jumped 31% that day, then slipped back.",
+   "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "https://www.openingbelldailynews.com/p/nvidia-record-one-day-market-value-gain-nov-24-2026"
+   ]
+  },
+  "QCOM": {
+   "text": "No company news. Chip stocks jumped together on Monday, when it rose 10%.",
+   "sources": [
+    "https://www.trefis.com/stock/qcom/articles/628621/what-sent-qualcomm-stock-higher/2026-11-25"
+   ]
+  },
+  "COHR": {
+   "text": "No company news. Optical network stocks bounced back from Wednesday's AI sell-off; it rose 14% on Friday.",
+   "sources": [
+    "https://247wallst.com/investing/2026/11/27/coherent-jumps-12-as-optical-stocks-rebound-from-wednesdays-ai-selloff-applied-optoelectronics-and-lumentum-rise-7/"
+   ]
+  },
+  "WST": {
+   "text": "No company news. It fell on three of the four days, while fellow suppliers Align and Cooper rose.",
+   "sources": []
+  },
+  "CRWD": {
+   "text": "Agreed on Monday to buy rival Zscaler in an all-stock deal worth about $43.9B, and fell 9% that day.",
+   "sources": [
+    "https://www.fool.com/investing/2026/11/23/zscaler-stock-surged-on-crowdstrike-s-usd43-9-billion-buyout-here-s-how-much-shareholders-will-actually-get/"
+   ]
+  },
+  "SJM": {
+   "text": "Profit beat forecasts on Tuesday, but its quarterly sales fell. The shares dropped on all four days.",
+   "sources": [
+    "https://www.marketscreener.com/news/j-m-smucker-share-fall-after-fiscal-q2-sales-decline-ce7851dbda89f026"
+   ]
+  },
+  "MDT": {
+   "text": "Quarterly sales of $9.4B came in below the $9.48B expected on Tuesday, when the shares fell 4.6%.",
+   "sources": [
+    "https://www.investing.com/news/stock-market-news/why-is-medtronic-stock-sliding-today-93CH-5048540"
+   ]
+  },
+  "HRL": {
+   "text": "No company news. Fellow food maker Smucker also fell. Hormel reports its results on 3 December.",
+   "sources": [
+    "https://www.marketbeat.com/instant-alerts/upcoming-hormel-foods-hrl-expected-to-release-earnings-on-thursday-2026-11-26/"
+   ]
+  }
+ },
+ "watch": [
+  {
+   "when": "Tue",
+   "title": "Marvell results",
+   "text": "An AI chip maker reports after a bumpy week.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "when": "Wed",
+   "title": "Salesforce results",
+   "text": "The software giant reports after the close.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+  },
+  {
+   "when": "Fri",
+   "title": "November jobs report",
+   "text": "The monthly US hiring figures land at 8:30am ET.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "question": "Did Huang's return end the AI sell-off?"
+}

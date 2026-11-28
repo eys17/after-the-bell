@@ -1,0 +1,52 @@
+{
+ "ticker": "MDT",
+ "why_this_company": {
+  "text": "It reported results on Tuesday 24 November. Profit per share beat forecasts, but sales of $9.4B fell short of the $9.48B expected, and the shares fell 4.6% that day.",
+  "sources": [
+   "https://www.investing.com/news/stock-market-news/why-is-medtronic-stock-sliding-today-93CH-5048540",
+   "https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio"
+  ]
+ },
+ "title": "Medtronic: growing sales, flat shares",
+ "short_name": "Medtronic",
+ "hook": "Sales have grown every year, yet the shares are where they were five years ago. What is holding them back?",
+ "what_it_does": [
+  "Makes medical devices used in hospitals: heart pacemakers, spine and brain implants, and surgical tools.",
+  "Its customers are hospitals, doctors and health systems in more than 150 countries.",
+  "A fast-growing area: catheters that use electric pulses to treat an irregular heartbeat (pulsed field ablation).",
+  "In October it split off MiniMed, its insulin pump business, so diabetes is no longer part of the company."
+ ],
+ "segments": {
+  "period": "latest quarter, to Oct 2026",
+  "source": "https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio",
+  "source_name": "Medtronic results",
+  "items": [
+   {"name": "Heart and blood vessels", "pct": 40.4},
+   {"name": "Brain, spine and nerves", "pct": 28.9},
+   {"name": "Surgical tools", "pct": 24.0},
+   {"name": "Other (incl. MiniMed)", "pct": 6.7}
+  ]
+ },
+ "takeaways": {
+  "price": "Over five years the shares are about flat (+0.8%), while the S&P 500 gained about 59%.",
+  "growth": "Sales grew about 5% a year over three years, to $36.4B. The newest quarter ($9.36B, +4.5%) isn't in these figures yet.",
+  "margins": "Of every sales dollar, about 65 cents is left after making the products, and about 13 cents ends up as profit.",
+  "health": "Debt ($28.2B) is larger than cash ($8.8B). It paid $3.6B in dividends last year. Price is 23 times last year's profit.",
+  "assumes": "Today's price implies about 7% yearly growth in free cash flow (cash left after running and investing in the business) for 10 years. It grew about 6% a year lately."
+ },
+ "bull": [
+  {"text": "Fans point to its heart-rhythm treatments: cardiac ablation sales grew 58% last quarter, including 80% growth in the US.", "source": "https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio", "source_name": "Medtronic"},
+  {"text": "Supporters see a big new market in renal denervation, a blood-pressure procedure that Medicare agreed to cover in 2025.", "source": "https://news.medtronic.com/2025-10-28-U-S-Centers-for-Medicare-Medicaid-Services-finalizes-National-Coverage-Determination-for-the-Medtronic-Symplicity-Spyral-TM-renal-denervation-RDN-system", "source_name": "Medtronic"},
+  {"text": "Its Hugo surgical robot won US clearance for general surgery, which the boss says widens where it can compete.", "source": "https://www.medtechdive.com/news/medtronic-continues-to-see-growth-in-cardiovascular-business/875613/", "source_name": "MedTech Dive"}
+ ],
+ "bear": [
+  {"text": "Sceptics note that sales missed forecasts last quarter, and the company expects growth to slow to about 5% this quarter.", "source": "https://www.investing.com/news/company-news/medtronic-q2-fy27-slides-65-organic-growth-stock-falls-4-93CH-5048369", "source_name": "Investing.com"},
+  {"text": "Abbott, J&J and Boston Scientific are fighting hard in ablation. J.P. Morgan said those sales came in below its forecast.", "source": "https://www.medtechdive.com/news/medtronic-continues-to-see-growth-in-cardiovascular-business/875613/", "source_name": "MedTech Dive"},
+  {"text": "Weak spots remain: heart valve sales shrank under competition, and sales of spine and brain stimulators fell 2%.", "source": "https://finance.yahoo.com/healthcare/articles/medtronic-plc-mdt-q2-2027-162046699.html", "source_name": "Yahoo Finance"}
+ ],
+ "watch": [
+  {"when": "Dec 10", "title": "Investor Day", "text": "Two days of presentations on its plans and longer-term growth goals.", "source": "https://investorrelations.medtronic.com/"},
+  {"when": "Feb", "title": "Next results", "text": "Expected in February. Medtronic hasn't confirmed the exact date yet.", "source": "https://public.com/stocks/mdt/earnings"}
+ ],
+ "question": "Can new heart and blood-pressure treatments speed Medtronic up?"
+}

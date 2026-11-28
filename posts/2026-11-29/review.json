@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "MDT was in this week's news (Q2 FY27 results Nov 24, $9.4B vs $9.48B, -4.56% that day) and is not a repeat (the only other deep dive in the last 12 weeks was NVDA on 2026-11-22). Segment shares match the release ($3,785/$2,705/$2,245/$629M of $9,364M = 40/29/24/7%), and MiniMed's split-off completed Oct 15, which is why 'incl. MiniMed' is in the quarter. Takeaways match deepdive_data, and the note that the newest quarter isn't in the charts is present. All 6 bull and bear points are supported: ablation +58% and US +80%, the Oct 2025 CMS renal denervation coverage, Hugo's general surgery clearance and Martha quote, Q3 organic guide ~5%, JPM's ablation miss, structural heart down mid-single digits and neuromodulation -2%. The two sides are balanced. There is no verdict, and the reverse-DCF slide says 'not a forecast'. Investor Day is Dec 10-11. The 10 slides are clean."
+}

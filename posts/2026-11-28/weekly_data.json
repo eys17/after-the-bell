@@ -1,0 +1,334 @@
+{
+ "saturday": "2026-11-28",
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-27",
+ "sessions": 4,
+ "generated_utc": "2026-11-28T14:05:16+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7297.49,
+   "chg": 5.6,
+   "ytd": 6.6
+  },
+  "Nasdaq": {
+   "close": 24129.5,
+   "chg": 6.68
+  },
+  "Dow": {
+   "close": 50774.94,
+   "chg": 5.46
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-11-23",
+   "day": "Mon",
+   "close": 7237.17,
+   "chg": 4.73
+  },
+  {
+   "date": "2026-11-24",
+   "day": "Tue",
+   "close": 7201.09,
+   "chg": -0.5
+  },
+  {
+   "date": "2026-11-25",
+   "day": "Wed",
+   "close": 7182.78,
+   "chg": -0.25
+  },
+  {
+   "date": "2026-11-27",
+   "day": "Fri",
+   "close": 7297.49,
+   "chg": 1.6
+  }
+ ],
+ "our_daily_headlines": {
+  "2026-11-23": "Huang's return sparks a huge tech rebound",
+  "2026-11-24": "Chipmakers slide after Nvidia's big rally",
+  "2026-11-25": "Chip stocks slide, but the Dow ends higher",
+  "2026-11-27": "AI stocks rebound in a short Black Friday"
+ },
+ "breadth_up": 485,
+ "breadth_down": 17,
+ "n": 502,
+ "winners": [
+  {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "sector": "Industrials",
+   "sub_industry": "Aerospace & Defense",
+   "close": 363.48,
+   "chg": 24.85,
+   "daily": {
+    "2026-11-23": 5.65,
+    "2026-11-24": 3.81,
+    "2026-11-25": 7.43,
+    "2026-11-27": 5.96
+   },
+   "sub_industry_peers": {
+    "HONA": 11.21,
+    "HII": 9.12,
+    "BA": 7.28,
+    "LMT": 7.14
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir Technologies",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 172.17,
+   "chg": 19.99,
+   "daily": {
+    "2026-11-23": 11.06,
+    "2026-11-24": 1.14,
+    "2026-11-25": 1.5,
+    "2026-11-27": 5.24
+   },
+   "sub_industry_peers": {
+    "TRMB": 10.19,
+    "CRM": 9.74,
+    "OKTA": 8.36,
+    "CDNS": 7.93
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 150.49,
+   "chg": 19.88,
+   "daily": {
+    "2026-11-23": 31.48,
+    "2026-11-24": -5.86,
+    "2026-11-25": -3.91,
+    "2026-11-27": 0.8
+   },
+   "sub_industry_peers": {
+    "QCOM": 19.56,
+    "SWKS": 17.25,
+    "MRVL": 14.93,
+    "INTC": 11.93
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 179.27,
+   "chg": 19.56,
+   "daily": {
+    "2026-11-23": 10.3,
+    "2026-11-24": -0.25,
+    "2026-11-25": 2.24,
+    "2026-11-27": 6.29
+   },
+   "sub_industry_peers": {
+    "NVDA": 19.88,
+    "SWKS": 17.25,
+    "MRVL": 14.93,
+    "INTC": 11.93
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "close": 223.79,
+   "chg": 19.53,
+   "daily": {
+    "2026-11-23": 15.27,
+    "2026-11-24": -9.07,
+    "2026-11-25": -0.03,
+    "2026-11-27": 14.07
+   },
+   "sub_industry_peers": {
+    "GLW": 11.34,
+    "APH": 7.77
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "WST",
+   "name": "West Pharmaceutical Services",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Supplies",
+   "close": 366.17,
+   "chg": -6.18,
+   "daily": {
+    "2026-11-23": 2.31,
+    "2026-11-24": -2.64,
+    "2026-11-25": -4.07,
+    "2026-11-27": -1.82
+   },
+   "sub_industry_peers": {
+    "ALGN": 6.96,
+    "COO": 5.77
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 217.2,
+   "chg": -5.33,
+   "daily": {
+    "2026-11-23": -8.92,
+    "2026-11-24": 0.9,
+    "2026-11-25": -0.74,
+    "2026-11-27": 3.77
+   },
+   "sub_industry_peers": {
+    "FTNT": 11.98,
+    "TWLO": 7.85,
+    "PANW": 6.83,
+    "NOW": 5.92
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "SJM",
+   "name": "J.M. Smucker Company (The)",
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats",
+   "close": 126.86,
+   "chg": -5.1,
+   "daily": {
+    "2026-11-23": -0.67,
+    "2026-11-24": -1.45,
+    "2026-11-25": -0.6,
+    "2026-11-27": -2.46
+   },
+   "sub_industry_peers": {
+    "MKC": 4.77,
+    "KHC": 4.33,
+    "HSY": 4.15,
+    "HRL": -3.48
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "MDT",
+   "name": "Medtronic",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment",
+   "close": 95.41,
+   "chg": -4.53,
+   "daily": {
+    "2026-11-23": 0.78,
+    "2026-11-24": -4.56,
+    "2026-11-25": -0.07,
+    "2026-11-27": -0.68
+   },
+   "sub_industry_peers": {
+    "ZBH": 9.23,
+    "SYK": 7.83,
+    "ISRG": 7.8,
+    "BSX": 7.79
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats",
+   "close": 22.72,
+   "chg": -3.48,
+   "daily": {
+    "2026-11-23": -1.95,
+    "2026-11-24": 0.82,
+    "2026-11-25": -0.77,
+    "2026-11-27": -1.6
+   },
+   "sub_industry_peers": {
+    "SJM": -5.1,
+    "MKC": 4.77,
+    "KHC": 4.33,
+    "HSY": 4.15
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   7.84
+  ],
+  [
+   "Materials",
+   7.21
+  ],
+  [
+   "Consumer Discretionary",
+   5.92
+  ],
+  [
+   "Industrials",
+   5.49
+  ],
+  [
+   "Communication Services",
+   5.17
+  ],
+  [
+   "Financials",
+   4.98
+  ],
+  [
+   "Health Care",
+   4.08
+  ],
+  [
+   "Real Estate",
+   3.91
+  ],
+  [
+   "Energy",
+   2.38
+  ],
+  [
+   "Consumer Staples",
+   2.25
+  ],
+  [
+   "Utilities",
+   2.1
+  ]
+ ],
+ "stats": {
+  "pct_up": 97,
+  "spx_up_days": 2,
+  "biggest_day_move": {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "date": "2026-11-23",
+   "day": "Monday",
+   "chg": 31.48
+  },
+  "best_sector": [
+   "Information Technology",
+   7.84
+  ],
+  "worst_sector": [
+   "Utilities",
+   2.1
+  ],
+  "spx_ytd": 6.6
+ },
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

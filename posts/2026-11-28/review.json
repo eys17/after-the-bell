@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All sources check out: the S&P 500's +5.6% best week since April 2025 (Spectrum); Huang reinstated Nov 23 (Nvidia release); the $952B Nvidia gain vs Microsoft's $450B on 30 Jul 2026 means more than double (Opening Bell Daily); PLTR +10.6% and QCOM +10.3% Monday with no company news; CRWD's ~$43.9B all-stock Zscaler deal with ~9.6% drop; SJM's EPS beat and sales decline on Nov 24; MDT's $9.4B vs $9.48B; HRL reporting Dec 3; Marvell Tue Dec 1, Salesforce Wed Dec 2 after close, and jobs Fri Dec 4 8:30am ET (BLS). The AXON, WST and SJM day patterns match data; no company catalyst was found for AXON or WST; day labels match approved daily posts; the slides are clean. Minor: in COHR's line, Wednesday is the source's date for the optical sell-off, but by closing prices COHR fell 9.1% Tue and was flat Wed (-0.03%). The line is not false, so this was not failed."
+}
