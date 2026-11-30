@@ -1,0 +1,58 @@
+{
+  "headline": "AI stocks bounce to end a rough November",
+  "headline_em": "AI stocks",
+  "context": "Tech and AI shares bounced back on the last day of the month, but the S&P 500 and Nasdaq still had their worst November since 2008.",
+  "chart_title": "Tech led; most sectors fell",
+  "why": {
+    "BE": {
+      "text": "Bloomberg reported SpaceX plans to use Bloom's fuel cells to power an AI data centre in Texas.",
+      "sources": [
+        "https://in.investing.com/news/stock-market-news/bloom-energy-soars-18-as-spacex-emerges-as-potential-major-customer-5731035",
+        "https://www.tokenpost.com/news/investing/65380"
+      ]
+    },
+    "STX": {
+      "text": "No company news. Storage and memory stocks rallied with chip names; Western Digital also jumped.",
+      "sources": [
+        "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+      ]
+    },
+    "PANW": {
+      "text": "Cyber security stocks rallied on unproven chatter that AI could crack encryption. CrowdStrike rose too.",
+      "sources": [
+        "https://www.tokenpost.com/news/investing/65332",
+        "https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven/",
+        "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+      ]
+    },
+    "LULU": {
+      "text": "Data showed weak Black Friday foot traffic at clothing and shoe shops despite big discounts. Nike also fell.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/nke-lulu-stock-drops-amid-190747746.html"
+      ]
+    },
+    "LVS": {
+      "text": "No company news. Casino stocks fell together, with Wynn and MGM also lower.",
+      "sources": []
+    },
+    "CDW": {
+      "text": "No company news. The IT equipment reseller fell even as tech stocks rose; HP also dropped.",
+      "sources": []
+    }
+  },
+  "watch": [
+    {
+      "when": "Tue",
+      "title": "US job openings data",
+      "text": "October job openings and a factory survey give an early read on the economy.",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+      "when": "Fri",
+      "title": "November jobs report",
+      "text": "The monthly hiring figures land days before the Fed meets on 9 December.",
+      "source": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    }
+  ],
+  "question": "Was today's tech bounce a turning point, or just a pause?"
+}

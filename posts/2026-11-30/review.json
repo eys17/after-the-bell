@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All six reasons, the story (Fool: worst November since 2008 for S&P/Nasdaq) and the watch dates (Tue JOLTS+ISM, Fri 4 Dec jobs, Fed 9 Dec) match the sources; no Nov 30 company news found for LVS or CDW; slides are clean."
+}
