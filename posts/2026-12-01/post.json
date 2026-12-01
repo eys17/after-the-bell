@@ -1,0 +1,119 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-01",
+ "date_label": "Tue 1 Dec 2026",
+ "headline": "AI stocks lead a strong start to December",
+ "headline_em": "December",
+ "context": "AI infrastructure stocks led a rebound after a rough November, while strong economic data kept talk of another Fed rate rise alive.",
+ "spx_close": 7404.2,
+ "spx_chg": 0.81,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24800.05,
+   "chg": 1.31
+  },
+  "Dow": {
+   "close": 50935.33,
+   "chg": 0.22
+  }
+ },
+ "breadth_up": 254,
+ "breadth_down": 248,
+ "winners": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "chg": 18.09,
+   "why": "Kept climbing after reports that SpaceX plans to use Bloom's fuel cells to power an AI data centre in Texas."
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "chg": 9.57,
+   "why": "No company news. The optical parts maker rose as AI hardware stocks led the market; Corning also jumped."
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "chg": 9.42,
+   "why": "No company news. Building and grid contractors rose together; Comfort Systems and EMCOR also climbed."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "chg": -5.53,
+   "why": "No company news. Drug wholesalers fell together, with McKesson and Cencora also lower."
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "chg": -5.38,
+   "why": "The car auction firm's quarterly profit fell 19% while sales rose, in its first results since buying ACV."
+  },
+  {
+   "ticker": "UHS",
+   "name": "Universal Health Services",
+   "chg": -5.31,
+   "why": "No company news. Hospital operators fell together; HCA Healthcare also dropped sharply."
+  }
+ ],
+ "sectors": [
+  [
+   "Tech",
+   2.7
+  ],
+  [
+   "Energy",
+   1.77
+  ],
+  [
+   "Communication",
+   1.48
+  ],
+  [
+   "Industrials",
+   1.25
+  ],
+  [
+   "Utilities",
+   0.18
+  ],
+  [
+   "Consumer Discr.",
+   0.01
+  ],
+  [
+   "Real Estate",
+   -0.46
+  ],
+  [
+   "Consumer Staples",
+   -0.64
+  ],
+  [
+   "Materials",
+   -0.73
+  ],
+  [
+   "Financials",
+   -0.73
+  ],
+  [
+   "Health Care",
+   -1.3
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech led; health care fell most",
+ "watch": [
+  {
+   "when": "Fri",
+   "title": "November jobs report",
+   "text": "Hiring figures land days before the Fed's 9 December decision on interest rates.",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  }
+ ],
+ "question": "Is this the start of a December rally, or just a bounce?"
+}

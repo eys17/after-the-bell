@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-01",
+ "generated_utc": "2026-12-01T22:05:08+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7404.2,
+   "chg": 0.81
+  },
+  "Nasdaq": {
+   "close": 24800.05,
+   "chg": 1.31
+  },
+  "Dow": {
+   "close": 50935.33,
+   "chg": 0.22
+  }
+ },
+ "breadth_up": 254,
+ "breadth_down": 248,
+ "n": 502,
+ "winners": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "close": 227.22,
+   "chg": 18.09,
+   "sub_industry_peers": {
+    "VRT": 7.94,
+    "ETN": 6.32,
+    "EMR": 4.6,
+    "ROK": 3.05
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "close": 265.86,
+   "chg": 9.57,
+   "sub_industry_peers": {
+    "GLW": 8.81,
+    "APH": 5.71
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PWR",
+   "name": "Quanta Services",
+   "sector": "Industrials",
+   "sub_industry": "Construction & Engineering",
+   "close": 652.43,
+   "chg": 9.42,
+   "sub_industry_peers": {
+    "FIX": 5.99,
+    "EME": 3.95,
+    "J": 3.8
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "CAH",
+   "name": "Cardinal Health",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Distributors",
+   "close": 265.27,
+   "chg": -5.53,
+   "sub_industry_peers": {
+    "MCK": -2.97,
+    "HSIC": -1.96,
+    "COR": -1.3
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services",
+   "close": 30.23,
+   "chg": -5.38,
+   "sub_industry_peers": {
+    "LDOS": -0.78,
+    "CTAS": -0.73
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "UHS",
+   "name": "Universal Health Services",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Facilities",
+   "close": 176.57,
+   "chg": -5.31,
+   "sub_industry_peers": {
+    "HCA": -4.98
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   2.7
+  ],
+  [
+   "Energy",
+   1.77
+  ],
+  [
+   "Communication Services",
+   1.48
+  ],
+  [
+   "Industrials",
+   1.25
+  ],
+  [
+   "Utilities",
+   0.18
+  ],
+  [
+   "Consumer Discretionary",
+   0.01
+  ],
+  [
+   "Real Estate",
+   -0.46
+  ],
+  [
+   "Consumer Staples",
+   -0.64
+  ],
+  [
+   "Materials",
+   -0.73
+  ],
+  [
+   "Financials",
+   -0.73
+  ],
+  [
+   "Health Care",
+   -1.3
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons check out. BE: Bloomberg said SpaceX will use Bloom fuel cells at Starbase, Texas (Fool, 1 Dec). CPRT: Q1 net income -19.0%, revenue +4.8%, ACV deal closed 16 Oct (8-K, 1 Dec); the reworded line is accurate and implies no cause. Optional tweak: coverage blamed the drop on adjusted EPS of $0.37 vs $0.40 expected. COHR has no 1 Dec news (director share buys were 25 Nov); PWR, CAH and UHS have no company news and peers fell or rose with them (GuruFocus). Story and Fed-hike context match the Fool wrap; the Fed hiked in Sep 2026. Jobs report Fri 4 Dec, Fed decision 9 Dec. No advice; slides are clean."
+}

@@ -1,0 +1,55 @@
+{
+  "headline": "AI stocks lead a strong start to December",
+  "headline_em": "December",
+  "context": "AI infrastructure stocks led a rebound after a rough November, while strong economic data kept talk of another Fed rate rise alive.",
+  "chart_title": "Tech led; health care fell most",
+  "why": {
+    "BE": {
+      "text": "Kept climbing after reports that SpaceX plans to use Bloom's fuel cells to power an AI data centre in Texas.",
+      "sources": [
+        "https://www.fool.com/investing/2026/12/01/why-bloom-energy-exploded-higher-today/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+      ]
+    },
+    "COHR": {
+      "text": "No company news. The optical parts maker rose as AI hardware stocks led the market; Corning also jumped.",
+      "sources": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+      ]
+    },
+    "PWR": {
+      "text": "No company news. Building and grid contractors rose together; Comfort Systems and EMCOR also climbed.",
+      "sources": [
+        "https://www.gurufocus.com/news/9233135/quanta-services-pwr-stock-is-up-65-today-alongside-peers"
+      ]
+    },
+    "CAH": {
+      "text": "No company news. Drug wholesalers fell together, with McKesson and Cencora also lower.",
+      "sources": [
+        "https://www.gurufocus.com/news/9233134/cardinal-health-cah-stock-is-down-48-today-without-company-news"
+      ]
+    },
+    "CPRT": {
+      "text": "The car auction firm's quarterly profit fell 19% while sales rose, in its first results since buying ACV.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/copart-reports-first-quarter-fiscal-113000260.html",
+        "https://www.tradingview.com/news/tradingview:9d4a83eb9e89e:0-copart-revenue-rises-4-8-as-first-quarter-net-income-falls-19/"
+      ]
+    },
+    "UHS": {
+      "text": "No company news. Hospital operators fell together; HCA Healthcare also dropped sharply.",
+      "sources": [
+        "https://www.gurufocus.com/news/9233133/why-is-hca-healthcare-hca-stock-down-today-hospital-peers-also-fell"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Fri",
+      "title": "November jobs report",
+      "text": "Hiring figures land days before the Fed's 9 December decision on interest rates.",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    }
+  ],
+  "question": "Is this the start of a December rally, or just a bounce?"
+}
