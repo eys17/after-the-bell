@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All six reasons check out against the sources and data.json (ARE 2027 FFO midpoint $4.75 vs $6.40, about 26% lower; Ford sales down 8.9%, EVs down 72.5%, 704,152 Escape/Bronco Sport recalled; SOX down 2.59%, XLV up 1.69%, 10-yr 5.05%->5.08%; jobs report Fri 4 Dec, FOMC 9 Dec). Minor: the MRNA source dates the UBS talk to that day but was written before it took place, and the HUM GuruFocus page would not load, so its peer moves were checked against data.json instead. Slides are clean."
+}

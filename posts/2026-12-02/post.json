@@ -1,0 +1,119 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-02",
+ "date_label": "Wed 2 Dec 2026",
+ "headline": "Chips slide as money moves into health care",
+ "headline_em": "health care",
+ "context": "Investors swapped chip stocks for health care and other steady sectors as bond yields rose before Friday's jobs report and next week's Fed.",
+ "spx_close": 7401.26,
+ "spx_chg": -0.04,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24689.01,
+   "chg": -0.45
+  },
+  "Dow": {
+   "close": 51257.32,
+   "chg": 0.63
+  }
+ },
+ "breadth_up": 323,
+ "breadth_down": 176,
+ "winners": [
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "chg": 5.93,
+   "why": "Rose on the day it presented at a UBS conference, as biotech rallied; Vertex and Amgen also rose."
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana",
+   "chg": 5.25,
+   "why": "No company news. Health insurers rallied together; UnitedHealth and Elevance also rose."
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "chg": 5.15,
+   "why": "No company news. Drug-research suppliers rose together; Thermo Fisher and IQVIA also gained."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "ARE",
+   "name": "Alexandria Real Estate Equities",
+   "chg": -8.65,
+   "why": "The lab landlord's 2027 forecast, given at an investor day, has its core profit per share down about a quarter."
+  },
+  {
+   "ticker": "SWKS",
+   "name": "Skyworks Solutions",
+   "chg": -8.36,
+   "why": "No company news. Chip stocks sold off; Analog Devices and Microchip also fell sharply."
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "chg": -6.9,
+   "why": "November US sales fell 8.9% as electric car sales slumped, and it recalled over 700,000 SUVs."
+  }
+ ],
+ "sectors": [
+  [
+   "Consumer Staples",
+   1.3
+  ],
+  [
+   "Health Care",
+   1.28
+  ],
+  [
+   "Utilities",
+   1.11
+  ],
+  [
+   "Real Estate",
+   0.61
+  ],
+  [
+   "Energy",
+   0.61
+  ],
+  [
+   "Financials",
+   0.49
+  ],
+  [
+   "Industrials",
+   0.36
+  ],
+  [
+   "Communication",
+   0.1
+  ],
+  [
+   "Consumer Discr.",
+   -0.12
+  ],
+  [
+   "Materials",
+   -0.19
+  ],
+  [
+   "Tech",
+   -0.47
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Steady sectors rose, tech lagged",
+ "watch": [
+  {
+   "when": "Fri",
+   "title": "November jobs report",
+   "text": "Hiring figures land days before the Fed's 9 December decision on interest rates.",
+   "source": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+  }
+ ],
+ "question": "Is the move out of chips and into health care here to stay?"
+}

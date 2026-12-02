@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-02",
+ "generated_utc": "2026-12-02T22:05:35+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7401.26,
+   "chg": -0.04
+  },
+  "Nasdaq": {
+   "close": 24689.01,
+   "chg": -0.45
+  },
+  "Dow": {
+   "close": 51257.32,
+   "chg": 0.63
+  }
+ },
+ "breadth_up": 323,
+ "breadth_down": 176,
+ "n": 500,
+ "winners": [
+  {
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology",
+   "close": 252.67,
+   "chg": 5.93,
+   "sub_industry_peers": {
+    "VRTX": 3.88,
+    "AMGN": 3.38,
+    "REGN": 2.13,
+    "BIIB": 1.6
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "HUM",
+   "name": "Humana",
+   "sector": "Health Care",
+   "sub_industry": "Managed Health Care",
+   "close": 432.21,
+   "chg": 5.25,
+   "sub_industry_peers": {
+    "UNH": 2.47,
+    "ELV": 1.98,
+    "CNC": 1.28
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "sub_industry": "Life Sciences Tools & Services",
+   "close": 362.55,
+   "chg": 5.15,
+   "sub_industry_peers": {
+    "TMO": 3.77,
+    "IQV": 3.47,
+    "ILMN": 3.45,
+    "WAT": 2.32
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "ARE",
+   "name": "Alexandria Real Estate Equities",
+   "sector": "Real Estate",
+   "sub_industry": "Office REITs",
+   "close": 40.15,
+   "chg": -8.65,
+   "sub_industry_peers": {
+    "BXP": 0.84
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "SWKS",
+   "name": "Skyworks Solutions",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 77.3,
+   "chg": -8.36,
+   "sub_industry_peers": {
+    "ADI": -4.72,
+    "MCHP": -4.02,
+    "MPWR": -3.8,
+    "ON": -3.67
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor Company",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers",
+   "close": 11.47,
+   "chg": -6.9,
+   "sub_industry_peers": {
+    "GM": -4.39,
+    "TSLA": 0.03
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Consumer Staples",
+   1.3
+  ],
+  [
+   "Health Care",
+   1.28
+  ],
+  [
+   "Utilities",
+   1.11
+  ],
+  [
+   "Real Estate",
+   0.61
+  ],
+  [
+   "Energy",
+   0.61
+  ],
+  [
+   "Financials",
+   0.49
+  ],
+  [
+   "Industrials",
+   0.36
+  ],
+  [
+   "Communication Services",
+   0.1
+  ],
+  [
+   "Consumer Discretionary",
+   -0.12
+  ],
+  [
+   "Materials",
+   -0.19
+  ],
+  [
+   "Information Technology",
+   -0.47
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

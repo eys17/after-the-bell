@@ -1,0 +1,58 @@
+{
+  "headline": "Chips slide as money moves into health care",
+  "headline_em": "health care",
+  "context": "Investors swapped chip stocks for health care and other steady sectors as bond yields rose before Friday's jobs report and next week's Fed.",
+  "chart_title": "Steady sectors rose, tech lagged",
+  "why": {
+    "MRNA": {
+      "text": "Rose on the day it presented at a UBS conference, as biotech rallied; Vertex and Amgen also rose.",
+      "sources": [
+        "https://www.tipranks.com/news/why-is-moderna-stock-mrna-jumping-today-december-2",
+        "https://gvwire.com/2026/12/02/nasdaq-falls-as-ai-recovery-pauses-healthcare-supports-broader-market/"
+      ]
+    },
+    "HUM": {
+      "text": "No company news. Health insurers rallied together; UnitedHealth and Elevance also rose.",
+      "sources": [
+        "https://www.gurufocus.com/news/9235784/humana-hum-stock-is-up-59-today-as-health-insurers-rally",
+        "https://gvwire.com/2026/12/02/nasdaq-falls-as-ai-recovery-pauses-healthcare-supports-broader-market/"
+      ]
+    },
+    "CRL": {
+      "text": "No company news. Drug-research suppliers rose together; Thermo Fisher and IQVIA also gained.",
+      "sources": [
+        "https://api.finexus.net/api/news/earnings/131376/html"
+      ]
+    },
+    "ARE": {
+      "text": "The lab landlord's 2027 forecast, given at an investor day, has its core profit per share down about a quarter.",
+      "sources": [
+        "https://realtywire.com/alexandria-real-estate-2027-guidance/",
+        "https://kalkinemedia.com/us/news/announcements/alexandria-real-estate-equities-hosts-investor-day-on-december-2-2026-shares-2027-outlook"
+      ]
+    },
+    "SWKS": {
+      "text": "No company news. Chip stocks sold off; Analog Devices and Microchip also fell sharply.",
+      "sources": [
+        "https://www.gurufocus.com/news/9235511/skyworks-swks-stock-is-down-71-today-amid-chip-selloff",
+        "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026"
+      ]
+    },
+    "F": {
+      "text": "November US sales fell 8.9% as electric car sales slumped, and it recalled over 700,000 SUVs.",
+      "sources": [
+        "https://www.gurufocus.com/news/9235355/ford-f-november-us-sales-fall-89-as-ev-deliveries-plunge-725",
+        "https://parameter.io/ford-f-stock-drops-6-as-carbon-monoxide-recall-reaches-704000-suvs/"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Fri",
+      "title": "November jobs report",
+      "text": "Hiring figures land days before the Fed's 9 December decision on interest rates.",
+      "source": "https://fedratecalc.com/us-economic-calendar/december-2026/"
+    }
+  ],
+  "question": "Is the move out of chips and into health care here to stay?"
+}
