@@ -1,0 +1,62 @@
+{
+  "headline": "Encryption scare lifts cyber, sinks crypto",
+  "headline_em": "Encryption scare",
+  "context": "A US security warning about weak encryption sent cybersecurity stocks soaring and bitcoin tumbling, while the S&P 500 ended almost flat.",
+  "chart_title": "Tech led, energy and financials fell",
+  "why": {
+    "BIIB": {
+      "text": "Its lupus drug litifilimab succeeded in a late-stage trial for the skin form of lupus, though it missed in the wider disease.",
+      "sources": [
+        "https://investing.com/news/analyst-ratings/baird-raises-biogen-stock-price-target-to-307-on-cle-trial-win-93CH-5064919"
+      ]
+    },
+    "FFIV": {
+      "text": "No company news. It rose with security stocks after a US warning on encryption; Cisco also jumped.",
+      "sources": [
+        "https://unusualwhales.com/news/why-is-ffiv-stock-up-today-cybersecurity-rally-encryption-2026-12-03",
+        "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
+      ]
+    },
+    "PANW": {
+      "text": "Security stocks surged after the NSA urged a fast move to stronger encryption; CrowdStrike and Fortinet also soared.",
+      "sources": [
+        "https://www.tradingview.com/news/benzinga:82a85f9a4094b:0-why-is-palo-alto-networks-stock-soaring-thursday/",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+      ]
+    },
+    "DXCM": {
+      "text": "A draft Medicare plan widens cover for glucose monitors less than hoped, and Baird downgraded it; Abbott also fell.",
+      "sources": [
+        "https://www.ibtimes.com.au/dexcom-shares-plunge-medicare-cgm-coverage-proposal-1879765"
+      ]
+    },
+    "HRL": {
+      "text": "Quarterly profit of $0.34 a share missed the $0.37 expected, and its 2027 forecast was below what analysts hoped.",
+      "sources": [
+        "https://www.investing.com/news/earnings/hormel-foods-stock-drops-as-q4-results-and-outlook-miss-estimates-93CH-5063996"
+      ]
+    },
+    "COIN": {
+      "text": "Crypto stocks sank as bitcoin hit a two-year low on fears that weaker encryption could expose digital coins.",
+      "sources": [
+        "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+        "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Fri",
+      "title": "November jobs report",
+      "text": "The last big hiring update before the Fed's interest rate decision next week.",
+      "source": "https://www.regardsofwallstreet.com/news/november-jobs-report-2026-december-4-date-forecast"
+    },
+    {
+      "when": "Wed",
+      "title": "Fed rate decision",
+      "text": "The Fed sets interest rates on 9 December, with a press conference after.",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    }
+  ],
+  "question": "Is the encryption scare a real threat to crypto or an overreaction?"
+}

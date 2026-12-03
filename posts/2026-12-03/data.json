@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-03",
+ "generated_utc": "2026-12-03T23:35:36+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7405.98,
+   "chg": 0.06
+  },
+  "Nasdaq": {
+   "close": 24773.02,
+   "chg": 0.34
+  },
+  "Dow": {
+   "close": 51156.87,
+   "chg": -0.2
+  }
+ },
+ "breadth_up": 257,
+ "breadth_down": 239,
+ "n": 500,
+ "winners": [
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "sector": "Health Care",
+   "sub_industry": "Biotechnology",
+   "close": 308.25,
+   "chg": 18.71,
+   "sub_industry_peers": {
+    "MRNA": -2.66,
+    "GILD": -1.38,
+    "VRTX": -1.32,
+    "AMGN": -1.01
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "close": 391.9,
+   "chg": 18.14,
+   "sub_industry_peers": {
+    "CSCO": 7.51,
+    "LITE": 4.31,
+    "ANET": 1.14,
+    "MSI": 0.99
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 461.91,
+   "chg": 14.17,
+   "sub_industry_peers": {
+    "CRWD": 13.53,
+    "FTNT": 11.32,
+    "NOW": -2.54,
+    "MSFT": -1.98
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment",
+   "close": 71.54,
+   "chg": -15.92,
+   "sub_industry_peers": {
+    "ABT": -3.74,
+    "PODD": -1.97,
+    "MDT": -1.68,
+    "IDXX": -1.23
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "sector": "Consumer Staples",
+   "sub_industry": "Packaged Foods & Meats",
+   "close": 19.51,
+   "chg": -11.6,
+   "sub_industry_peers": {
+    "GIS": -1.19,
+    "MDLZ": -0.75,
+    "MKC": 0.65,
+    "HSY": -0.56
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data",
+   "close": 97.38,
+   "chg": -9.92,
+   "sub_industry_peers": {
+    "CME": -2.02,
+    "ICE": -1.78,
+    "MSCI": -1.75,
+    "FDS": -1.61
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   1.39
+  ],
+  [
+   "Materials",
+   0.93
+  ],
+  [
+   "Industrials",
+   0.72
+  ],
+  [
+   "Utilities",
+   0.31
+  ],
+  [
+   "Consumer Staples",
+   0.27
+  ],
+  [
+   "Real Estate",
+   0.05
+  ],
+  [
+   "Health Care",
+   -0.16
+  ],
+  [
+   "Consumer Discretionary",
+   -0.41
+  ],
+  [
+   "Communication Services",
+   -0.82
+  ],
+  [
+   "Financials",
+   -1.29
+  ],
+  [
+   "Energy",
+   -1.52
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

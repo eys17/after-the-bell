@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All six reasons check out against same-day sources (BIIB CLE win/SLE miss; HRL $0.34 vs $0.37 and FY27 $1.32-1.42 vs $1.48; DXCM draft Medicare LCD + Baird cut to Neutral, ABT down; COIN/bitcoin 'lowest in more than two years' per Yahoo; PANW/FFIV on the NSA/CISA encryption call). Fool wrap-up confirms story and index moves; jobs report Fri 4 Dec and FOMC 9 Dec confirmed. Minor, not blocking: Fool attributes Cisco's +7.5% to a partnership announcement, so 'Cisco also jumped' on the FFIV line is true but Cisco may not have moved for the same reason."
+}

@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-03",
+ "date_label": "Thu 3 Dec 2026",
+ "headline": "Encryption scare lifts cyber, sinks crypto",
+ "headline_em": "Encryption scare",
+ "context": "A US security warning about weak encryption sent cybersecurity stocks soaring and bitcoin tumbling, while the S&P 500 ended almost flat.",
+ "spx_close": 7405.98,
+ "spx_chg": 0.06,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24773.02,
+   "chg": 0.34
+  },
+  "Dow": {
+   "close": 51156.87,
+   "chg": -0.2
+  }
+ },
+ "breadth_up": 257,
+ "breadth_down": 239,
+ "winners": [
+  {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "chg": 18.71,
+   "why": "Its lupus drug litifilimab succeeded in a late-stage trial for the skin form of lupus, though it missed in the wider disease."
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "chg": 18.14,
+   "why": "No company news. It rose with security stocks after a US warning on encryption; Cisco also jumped."
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "chg": 14.17,
+   "why": "Security stocks surged after the NSA urged a fast move to stronger encryption; CrowdStrike and Fortinet also soared."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "chg": -15.92,
+   "why": "A draft Medicare plan widens cover for glucose monitors less than hoped, and Baird downgraded it; Abbott also fell."
+  },
+  {
+   "ticker": "HRL",
+   "name": "Hormel Foods",
+   "chg": -11.6,
+   "why": "Quarterly profit of $0.34 a share missed the $0.37 expected, and its 2027 forecast was below what analysts hoped."
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "chg": -9.92,
+   "why": "Crypto stocks sank as bitcoin hit a two-year low on fears that weaker encryption could expose digital coins."
+  }
+ ],
+ "sectors": [
+  [
+   "Tech",
+   1.39
+  ],
+  [
+   "Materials",
+   0.93
+  ],
+  [
+   "Industrials",
+   0.72
+  ],
+  [
+   "Utilities",
+   0.31
+  ],
+  [
+   "Consumer Staples",
+   0.27
+  ],
+  [
+   "Real Estate",
+   0.05
+  ],
+  [
+   "Health Care",
+   -0.16
+  ],
+  [
+   "Consumer Discr.",
+   -0.41
+  ],
+  [
+   "Communication",
+   -0.82
+  ],
+  [
+   "Financials",
+   -1.29
+  ],
+  [
+   "Energy",
+   -1.52
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech led, energy and financials fell",
+ "watch": [
+  {
+   "when": "Fri",
+   "title": "November jobs report",
+   "text": "The last big hiring update before the Fed's interest rate decision next week.",
+   "source": "https://www.regardsofwallstreet.com/news/november-jobs-report-2026-december-4-date-forecast"
+  },
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "The Fed sets interest rates on 9 December, with a press conference after.",
+   "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  }
+ ],
+ "question": "Is the encryption scare a real threat to crypto or an overreaction?"
+}
