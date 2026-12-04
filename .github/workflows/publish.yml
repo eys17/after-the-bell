@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency: ${{ github.workflow }}
 
@@ -31,7 +32,7 @@ jobs:
             echo "dates=${{ github.event.inputs.date }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "schedule" ]; then
             d=$(TZ=America/New_York date +%F)
-            if [ -f "posts/$d/APPROVED" ] && [ ! -f "posts/$d/PUBLISHED" ]; then echo "dates=$d" >> "$GITHUB_OUTPUT"; else echo "dates=" >> "$GITHUB_OUTPUT"; fi
+            if [ -f "posts/$d/APPROVED" ] && [ ! -f "posts/$d/PUBLISHED" ] && [ ! -f "posts/$d/ATTEMPTED" ]; then echo "dates=$d" >> "$GITHUB_OUTPUT"; else echo "dates=" >> "$GITHUB_OUTPUT"; fi
           else
             d=$(git diff --name-only HEAD~1 HEAD -- 'posts/*/APPROVED' | cut -d/ -f2 | sort -u | tr '\n' ' ')
             echo "dates=$d" >> "$GITHUB_OUTPUT"
@@ -51,5 +52,11 @@ jobs:
         run: |
           git config user.name "after-the-bell-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add posts/*/PUBLISHED checks/publish.log 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Published $(date -u +%F)" && git pull --rebase -q && git push)
+          git add posts/*/PUBLISHED posts/*/ATTEMPTED checks/publish.log 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Published $(date -u +%F)" && git pull --rebase -X theirs -q && git push)
+      - name: Email on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create -R ${{ github.repository }} --title "After the Bell: posting failed (${{ steps.which.outputs.dates }})" --body "The single posting attempt failed and will NOT be retried automatically. Check Instagram first - it sometimes posts even when it reports an error. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. To allow one more try, delete posts/<date>/ATTEMPTED and run the workflow again."
