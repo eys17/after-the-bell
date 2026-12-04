@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-04",
+ "date_label": "Fri 4 Dec 2026",
+ "headline": "OpenAI revenue worry sinks chip stocks",
+ "headline_em": "OpenAI",
+ "context": "AI and chip stocks slid after a report that OpenAI's sales are well below its own target, and the US unexpectedly lost jobs in November.",
+ "spx_close": 7297.07,
+ "spx_chg": -1.47,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24186.78,
+   "chg": -2.37
+  },
+  "Dow": {
+   "close": 50760.79,
+   "chg": -0.77
+  }
+ },
+ "breadth_up": 277,
+ "breadth_down": 223,
+ "winners": [
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "chg": 8.31,
+   "why": "Scotiabank upgraded it, saying the move to stronger, quantum-proof encryption could lift spending on security."
+  },
+  {
+   "ticker": "AKAM",
+   "name": "Akamai Technologies",
+   "chg": 7.28,
+   "why": "HSBC upgraded it to buy from hold, a rare gain for tech on a day when chip stocks slumped."
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "chg": 5.88,
+   "why": "Quarterly profit of $5.90 a share beat the $5.63 expected, and it raised its full-year sales and profit forecast."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "chg": -9.53,
+   "why": "No company news. It fell with AI-linked optical and tech stocks; peers Corning and Amphenol also dropped."
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "chg": -9.44,
+   "why": "Its anchor AI customer, OpenAI, is reportedly well short of its revenue goal; Oracle borrowed heavily to build for it."
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "chg": -8.12,
+   "why": "No company news. It fell in a broad chip sell-off over OpenAI's stalled sales; AMD, Broadcom and Nvidia also slid."
+  }
+ ],
+ "sectors": [
+  [
+   "Health Care",
+   1.64
+  ],
+  [
+   "Consumer Staples",
+   0.89
+  ],
+  [
+   "Real Estate",
+   0.82
+  ],
+  [
+   "Materials",
+   0.48
+  ],
+  [
+   "Consumer Discr.",
+   0.25
+  ],
+  [
+   "Energy",
+   0.11
+  ],
+  [
+   "Communication",
+   0.05
+  ],
+  [
+   "Industrials",
+   -0.19
+  ],
+  [
+   "Utilities",
+   -0.21
+  ],
+  [
+   "Financials",
+   -0.29
+  ],
+  [
+   "Tech",
+   -2.43
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech sank, health care held up",
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "The Fed sets interest rates on 9 December, days after a weak jobs report.",
+   "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "when": "Thu",
+   "title": "US inflation figures",
+   "text": "November's consumer price figures come out on 10 December.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "question": "Is the AI spending boom starting to run out of steam?"
+}

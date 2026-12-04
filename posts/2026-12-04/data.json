@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-04",
+ "generated_utc": "2026-12-04T22:04:54+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7297.07,
+   "chg": -1.47
+  },
+  "Nasdaq": {
+   "close": 24186.78,
+   "chg": -2.37
+  },
+  "Dow": {
+   "close": 50760.79,
+   "chg": -0.77
+  }
+ },
+ "breadth_up": 277,
+ "breadth_down": 223,
+ "n": 501,
+ "winners": [
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 178.25,
+   "chg": 8.31,
+   "sub_industry_peers": {
+    "NOW": -3.75,
+    "MSFT": -3.66,
+    "GEN": 3.03,
+    "TWLO": -1.85
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "AKAM",
+   "name": "Akamai Technologies",
+   "sector": "Information Technology",
+   "sub_industry": "Internet Services & Infrastructure",
+   "close": 108.82,
+   "chg": 7.28,
+   "sub_industry_peers": {
+    "VRSN": 3.32,
+    "GDDY": 2.52
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Other Specialty Retail",
+   "close": 673.89,
+   "chg": 5.88,
+   "sub_industry_peers": {
+    "TSCO": -0.95
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "close": 244.3,
+   "chg": -9.53,
+   "sub_industry_peers": {
+    "GLW": -5.6,
+    "APH": -3.35
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 97.52,
+   "chg": -9.44,
+   "sub_industry_peers": {
+    "SNPS": -4.58,
+    "CDNS": -4.44,
+    "PLTR": -2.12,
+    "DDOG": -2.09
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 1339.74,
+   "chg": -8.12,
+   "sub_industry_peers": {
+    "AMD": -8.01,
+    "AVGO": -7.82,
+    "NVDA": -7.81,
+    "INTC": -7.22
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Health Care",
+   1.64
+  ],
+  [
+   "Consumer Staples",
+   0.89
+  ],
+  [
+   "Real Estate",
+   0.82
+  ],
+  [
+   "Materials",
+   0.48
+  ],
+  [
+   "Consumer Discretionary",
+   0.25
+  ],
+  [
+   "Energy",
+   0.11
+  ],
+  [
+   "Communication Services",
+   0.05
+  ],
+  [
+   "Industrials",
+   -0.19
+  ],
+  [
+   "Utilities",
+   -0.21
+  ],
+  [
+   "Financials",
+   -0.29
+  ],
+  [
+   "Information Technology",
+   -2.43
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

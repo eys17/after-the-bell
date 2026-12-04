@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons confirmed for 4 Dec 2026 (Scotiabank FTNT upgrade on post-quantum crypto; HSBC AKAM hold->buy; ULTA $5.90 vs $5.63 and raised guidance; COHR/MPWR no company news, sector selloff; ORCL on WSJ OpenAI revenue report ~20% below internal target, debt-funded build-out). Kiplinger confirms OpenAI report plus -6,000 Nov jobs. FOMC decision Wed 9 Dec (fedratecalc; federalreserve.gov fetch was blocked), CPI Thu 10 Dec (BLS). Slides clean."
+}
