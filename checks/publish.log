@@ -12,3 +12,5 @@ Instagram API error on 17841431844809619/media_publish: 403 {"error":{"message":
 Instagram API error on 17841431844809619/media_publish: 403 {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.","error_user_title":"Действие заблокировано","fbtrace_id":"AaOtS6NMh9CZ35HB79Ara88"}}
 Instagram API error on 17841431844809619/media_publish: 403 {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Для защиты нашего сообщества мы ограничиваем некоторые действия. Свяжитесь с нами, если вы считаете, что произошла ошибка.","error_user_title":"Действие заблокировано","fbtrace_id":"AkrVNNuuadfI7eqhk3GIjpG"}}
 2026-12-04 Instagram reported an error but the post is live - marked PUBLISHED
+2026-12-05 Instagram reported an error but the post is live - marked PUBLISHED
+2026-12-06 is scheduled for a later day - not posting yet
