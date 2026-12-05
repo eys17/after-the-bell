@@ -1,0 +1,170 @@
+{
+ "kind": "weekly",
+ "brand": "After the Bell",
+ "date": "2026-12-05",
+ "date_label": "Sat 5 Dec 2026",
+ "week_label": "30 Nov – 4 Dec",
+ "headline": "OpenAI worry wipes out the week's gains",
+ "headline_em": "OpenAI worry",
+ "context": "Security stocks soared on an encryption warning, but a report on OpenAI's sales and a surprise drop in US jobs erased the S&P 500's gains on Friday.",
+ "indices": {
+  "S&P 500": {
+   "close": 7297.07,
+   "chg": -0.01,
+   "ytd": 6.6
+  },
+  "Nasdaq": {
+   "close": 24186.78,
+   "chg": 0.24
+  },
+  "Dow": {
+   "close": 50760.79,
+   "chg": -0.03
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "close": 7344.73,
+   "chg": 0.65,
+   "label": "AI stocks bounce to end November"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "close": 7404.2,
+   "chg": 0.81,
+   "label": "AI stocks start December strongly"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "close": 7401.26,
+   "chg": -0.04,
+   "label": "Chips slide, health care rises"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "close": 7405.98,
+   "chg": 0.06,
+   "label": "Encryption scare lifts cyber"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "close": 7297.07,
+   "chg": -1.47,
+   "label": "OpenAI sales worry sinks chips"
+  }
+ ],
+ "base_close": 7297.3,
+ "sessions": 5,
+ "winners": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "chg": 32.2,
+   "why": "Reports said SpaceX plans to use its fuel cells to power an AI data centre. It rose 18% Mon and Tue."
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "chg": 27.8,
+   "why": "Jumped 11% Thu as an NSA encryption warning lifted security stocks; Scotiabank upgraded it Friday."
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "chg": 27.22,
+   "why": "Rose 10% Mon on unproven chatter that AI could crack encryption, then 14% Thu after an NSA warning."
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "chg": 23.07,
+   "why": "Rose 8% Mon as cloud security sales passed $1B a year, then 13.5% Thu after the NSA encryption warning."
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "chg": 22.62,
+   "why": "No company news. Jumped 18% Thu with security stocks after the NSA encryption warning."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "chg": -14.83,
+   "why": "Fell 16% Thu after a draft Medicare plan widened cover for glucose monitors less than hoped."
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "chg": -14.69,
+   "why": "Bitcoin slid towards $50,000 on fears that weaker encryption could expose digital coins."
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "chg": -14.52,
+   "why": "Quarterly profit fell 19% in Tuesday's results, its first since buying ACV. It fell on four days."
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "chg": -12.16,
+   "why": "Fell almost 5% Mon as Guggenheim started covering it at neutral. It fell every day; FIS also slid."
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "chg": -11.64,
+   "why": "No company news for Monday's 6% drop. Macau's November casino takings then fell 11%; Wynn fell too."
+  }
+ ],
+ "stats": {
+  "pct_up": 58,
+  "spx_up_days": 3,
+  "biggest_day_move": {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "date": "2026-12-03",
+   "day": "Thursday",
+   "chg": 18.71
+  },
+  "best_sector": [
+   "Tech",
+   3.46
+  ],
+  "worst_sector": [
+   "Financials",
+   -1.97
+  ],
+  "spx_ytd": 6.6
+ },
+ "fun_fact": {
+  "text": "Bitcoin fell to within a dollar of $50,000 early Friday, its lowest price since August 2024. It was down 16% for the week and 43% for the year.",
+  "source": "https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/",
+  "source_name": "24/7 Wall St."
+ },
+ "days_title": "Steady gains, then a Friday slide",
+ "numbers_title": "Flat index, but 58% of stocks rose",
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "Markets expect the Fed to raise interest rates on 9 December.",
+   "source": "https://tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+  },
+  {
+   "when": "Thu",
+   "title": "US inflation figures",
+   "text": "November's consumer price figures come out on 10 December.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "question": "Is the OpenAI worry a blip, or the start of something bigger?"
+}

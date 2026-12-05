@@ -1,0 +1,351 @@
+{
+ "saturday": "2026-12-05",
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-04",
+ "sessions": 5,
+ "generated_utc": "2026-12-05T14:04:49+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7297.07,
+   "chg": -0.01,
+   "ytd": 6.6
+  },
+  "Nasdaq": {
+   "close": 24186.78,
+   "chg": 0.24
+  },
+  "Dow": {
+   "close": 50760.79,
+   "chg": -0.03
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "close": 7344.73,
+   "chg": 0.65
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "close": 7404.2,
+   "chg": 0.81
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "close": 7401.26,
+   "chg": -0.04
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "close": 7405.98,
+   "chg": 0.06
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "close": 7297.07,
+   "chg": -1.47
+  }
+ ],
+ "our_daily_headlines": {
+  "2026-11-30": "AI stocks bounce to end a rough November",
+  "2026-12-01": "AI stocks lead a strong start to December",
+  "2026-12-02": "Chips slide as money moves into health care",
+  "2026-12-03": "Encryption scare lifts cyber, sinks crypto",
+  "2026-12-04": "OpenAI revenue worry sinks chip stocks"
+ },
+ "breadth_up": 289,
+ "breadth_down": 211,
+ "n": 501,
+ "winners": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "close": 215.51,
+   "chg": 32.2,
+   "daily": {
+    "2026-11-30": 18.03,
+    "2026-12-01": 18.09,
+    "2026-12-02": -0.63,
+    "2026-12-03": 0.62,
+    "2026-12-04": -5.14
+   },
+   "sub_industry_peers": {
+    "VRT": 7.18,
+    "ETN": 5.17,
+    "AME": 5.0,
+    "EMR": 2.89
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 178.25,
+   "chg": 27.8,
+   "daily": {
+    "2026-11-30": 3.54,
+    "2026-12-01": 0.75,
+    "2026-12-02": 1.61,
+    "2026-12-03": 11.32,
+    "2026-12-04": 8.31
+   },
+   "sub_industry_peers": {
+    "PANW": 27.22,
+    "CRWD": 23.07,
+    "NOW": -8.99,
+    "MSFT": -8.69
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 466.61,
+   "chg": 27.22,
+   "daily": {
+    "2026-11-30": 10.14,
+    "2026-12-01": -1.58,
+    "2026-12-02": 1.76,
+    "2026-12-03": 14.17,
+    "2026-12-04": 1.02
+   },
+   "sub_industry_peers": {
+    "FTNT": 27.8,
+    "CRWD": 23.07,
+    "NOW": -8.99,
+    "MSFT": -8.69
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "close": 267.31,
+   "chg": 23.07,
+   "daily": {
+    "2026-11-30": 8.31,
+    "2026-12-01": -0.96,
+    "2026-12-02": 2.7,
+    "2026-12-03": 13.53,
+    "2026-12-04": -1.59
+   },
+   "sub_industry_peers": {
+    "FTNT": 27.8,
+    "PANW": 27.22,
+    "NOW": -8.99,
+    "MSFT": -8.69
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "close": 395.9,
+   "chg": 22.62,
+   "daily": {
+    "2026-11-30": 1.79,
+    "2026-12-01": 1.41,
+    "2026-12-02": -0.47,
+    "2026-12-03": 18.14,
+    "2026-12-04": 1.02
+   },
+   "sub_industry_peers": {
+    "CSCO": 12.8,
+    "LITE": 12.29,
+    "ANET": 12.2,
+    "CIEN": 8.35
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DXCM",
+   "name": "Dexcom",
+   "sector": "Health Care",
+   "sub_industry": "Health Care Equipment",
+   "close": 72.52,
+   "chg": -14.83,
+   "daily": {
+    "2026-11-30": -3.1,
+    "2026-12-01": 2.8,
+    "2026-12-02": 0.32,
+    "2026-12-03": -15.92,
+    "2026-12-04": 1.37
+   },
+   "sub_industry_peers": {
+    "SYK": -5.38,
+    "PODD": -4.17,
+    "RVTY": 4.14,
+    "ABT": -3.94
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data",
+   "close": 91.32,
+   "chg": -14.69,
+   "daily": {
+    "2026-11-30": -2.92,
+    "2026-12-01": 5.47,
+    "2026-12-02": -1.36,
+    "2026-12-03": -9.92,
+    "2026-12-04": -6.22
+   },
+   "sub_industry_peers": {
+    "CBOE": 5.99,
+    "MSCI": 3.66,
+    "FDS": 3.14,
+    "NDAQ": 2.21
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services",
+   "close": 28.38,
+   "chg": -14.52,
+   "daily": {
+    "2026-11-30": -3.77,
+    "2026-12-01": -5.38,
+    "2026-12-02": -1.89,
+    "2026-12-03": -6.37,
+    "2026-12-04": 2.2
+   },
+   "sub_industry_peers": {
+    "LDOS": 6.75,
+    "CTAS": -2.71
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "FISV",
+   "name": "Fiserv",
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services",
+   "close": 54.01,
+   "chg": -12.16,
+   "daily": {
+    "2026-11-30": -4.72,
+    "2026-12-01": -1.81,
+    "2026-12-02": -0.57,
+    "2026-12-03": -3.6,
+    "2026-12-04": -2.05
+   },
+   "sub_industry_peers": {
+    "FIS": -6.45,
+    "JKHY": -4.12,
+    "GPN": -2.55,
+    "PYPL": -2.52
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "LVS",
+   "name": "Las Vegas Sands",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Casinos & Gaming",
+   "close": 36.36,
+   "chg": -11.64,
+   "daily": {
+    "2026-11-30": -5.78,
+    "2026-12-01": -2.35,
+    "2026-12-02": -3.91,
+    "2026-12-03": -2.17,
+    "2026-12-04": 2.16
+   },
+   "sub_industry_peers": {
+    "WYNN": -7.32,
+    "MGM": -7.14
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   3.46
+  ],
+  [
+   "Industrials",
+   2.58
+  ],
+  [
+   "Energy",
+   1.32
+  ],
+  [
+   "Communication Services",
+   1.14
+  ],
+  [
+   "Utilities",
+   1.11
+  ],
+  [
+   "Consumer Staples",
+   0.92
+  ],
+  [
+   "Real Estate",
+   0.27
+  ],
+  [
+   "Health Care",
+   0.25
+  ],
+  [
+   "Consumer Discretionary",
+   0.01
+  ],
+  [
+   "Materials",
+   -0.02
+  ],
+  [
+   "Financials",
+   -1.97
+  ]
+ ],
+ "stats": {
+  "pct_up": 58,
+  "spx_up_days": 3,
+  "biggest_day_move": {
+   "ticker": "BIIB",
+   "name": "Biogen",
+   "date": "2026-12-03",
+   "day": "Thursday",
+   "chg": 18.71
+  },
+  "best_sector": [
+   "Information Technology",
+   3.46
+  ],
+  "worst_sector": [
+   "Financials",
+   -1.97
+  ],
+  "spx_ytd": 6.6
+ },
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

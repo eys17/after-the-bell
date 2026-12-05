@@ -1,0 +1,98 @@
+{
+ "ticker": "ORCL",
+ "why_this_company": {
+  "text": "On Friday it fell about 9.4% to its first close below $100 since May 2023, after a report that OpenAI, its anchor AI customer, is running well below its sales target.",
+  "sources": [
+   "https://www.fool.com/investing/2026/12/04/oracle-stock-just-closed-below-usd100-for-the-first-time-since-2023-here-s-the-1-number-to-watch-during-earnings-on-dec-14/",
+   "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/"
+  ]
+ },
+ "title": "Oracle: huge backlog, shares down 54%",
+ "short_name": "Oracle",
+ "hook": "Its order book grew by $209B in a year, yet its shares have more than halved. What is going on?",
+ "what_it_does": [
+  "Makes database software that big companies use to store and run their key data. Oracle calls it the most popular.",
+  "Rents out computing power in its cloud (OCI), including the graphics chips AI companies use to build their models.",
+  "Sells business software for accounts and planning (Fusion, NetSuite), plus hospital records software from Cerner.",
+  "OpenAI is its anchor AI customer, with a reported deal worth about $300B over roughly five years."
+ ],
+ "segments": {
+  "period": "quarter to Aug 2026",
+  "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+  "source_name": "Oracle results",
+  "items": [
+   {
+    "name": "Cloud",
+    "pct": 60.0
+   },
+   {
+    "name": "Software",
+    "pct": 28.7
+   },
+   {
+    "name": "Services",
+    "pct": 7.3
+   },
+   {
+    "name": "Hardware",
+    "pct": 4.0
+   }
+  ]
+ },
+ "takeaways": {
+  "price": "Up about 18% over five years, against about 61% for the S&P 500, after a 54% fall in the past year.",
+  "growth": "Sales grew about 10.5% a year over three years, to $67.4B. The latest quarter, $19.3B, was up 30% on a year earlier.",
+  "margins": "Of every sales dollar, about 66 cents is left after the direct costs of sales, and about 25 cents ends up as profit.",
+  "health": "Debt ($169B) is far larger than cash ($37B). It paid $5.8B in dividends last year. Price is 15 times last year's profit.",
+  "assumes": "Free cash flow (cash left after running and investing in the business) was -$28.7B over the last year as it builds data centres, so no implied growth can be worked out."
+ },
+ "bull": [
+  {
+   "text": "Fans point to its $664B backlog of signed contracts, up $209B in a year, as AI companies book its cloud.",
+   "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+   "source_name": "Oracle"
+  },
+  {
+   "text": "Cloud infrastructure sales grew 121% last quarter, and Oracle expects at least $90B of sales this year.",
+   "source": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/",
+   "source_name": "Oracle"
+  },
+  {
+   "text": "Supporters see growth beyond renting AI chips: database sales through other clouds rose 353%, plus health software.",
+   "source": "https://247wallst.com/investing/2026/11/18/oracle-has-a-growth-opportunity-that-goes-beyond-its-cloud-business/",
+   "source_name": "24/7 Wall St."
+  }
+ ],
+ "bear": [
+  {
+   "text": "Sceptics note that OpenAI's reported $300B contract is roughly 45% of Oracle's backlog, tying it closely to one customer.",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/oracle-credit-default-swap-spreads-160013569.html",
+   "source_name": "Barchart"
+  },
+  {
+   "text": "Borrowing is heavy: S&P cut its credit rating to BBB-, one notch above junk, and the cost to insure its debt hit a record.",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/oracle-credit-default-swap-spreads-160013569.html",
+   "source_name": "Barchart"
+  },
+  {
+   "text": "Cash is pouring into data centres: free cash flow was -$5.4B last quarter and isn't expected to turn positive until 2028.",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/oracle-credit-default-swap-spreads-160013569.html",
+   "source_name": "Barchart"
+  }
+ ],
+ "watch": [
+  {
+   "when": "Dec 14",
+   "title": "Next results",
+   "text": "Its first results since the OpenAI report. Due after the US market closes.",
+   "source": "https://finance.yahoo.com/technology/ai/articles/dear-oracle-stock-fans-mark-152946203.html"
+  },
+  {
+   "when": "Dec 9",
+   "title": "Fed rate decision",
+   "text": "Markets expect a rate rise. Oracle carries about $169B of debt.",
+   "source": "https://tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+  }
+ ],
+ "question": "Is Oracle's big AI bet worth all the borrowing?"
+}

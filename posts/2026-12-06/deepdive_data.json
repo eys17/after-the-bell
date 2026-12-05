@@ -1,0 +1,1426 @@
+{
+ "ticker": "ORCL",
+ "name": "Oracle Corporation",
+ "sector": "Information Technology",
+ "industry": "Application Software",
+ "sunday": "2026-12-06",
+ "as_of_close": "2026-12-04",
+ "price": 97.52,
+ "market_cap": 304038871040.0,
+ "cash": 37077000192.0,
+ "debt": 169142992896.0,
+ "enterprise_value": 436104863744.0,
+ "pe_trailing": 15.3,
+ "pe_forward": 8.8,
+ "dividend_yield": 2.05,
+ "week52": [
+  96.66,
+  250.25
+ ],
+ "perf_1y": -53.9,
+ "perf_5y": 18.2,
+ "chart_start": "2021-12-03",
+ "annual": [
+  {
+   "fy": "FY2023",
+   "period_end": "2023-05-31",
+   "revenue": 49954000000.0,
+   "net_income": 8503000000.0,
+   "gross_profit": 36390000000.0,
+   "operating_income": 13773000000.0,
+   "fcf": 8470000000.0,
+   "buybacks": 2503000000.0,
+   "dividends": 3668000000.0
+  },
+  {
+   "fy": "FY2024",
+   "period_end": "2024-05-31",
+   "revenue": 52961000000.0,
+   "net_income": 10467000000.0,
+   "gross_profit": 37818000000.0,
+   "operating_income": 16071000000.0,
+   "fcf": 11807000000.0,
+   "buybacks": 3242000000.0,
+   "dividends": 4391000000.0
+  },
+  {
+   "fy": "FY2025",
+   "period_end": "2025-05-31",
+   "revenue": 57399000000.0,
+   "net_income": 12443000000.0,
+   "gross_profit": 40472000000.0,
+   "operating_income": 18052000000.0,
+   "fcf": -394000000.0,
+   "buybacks": 1500000000.0,
+   "dividends": 4743000000.0
+  },
+  {
+   "fy": "FY2026",
+   "period_end": "2026-05-31",
+   "revenue": 67357000000.0,
+   "net_income": 17087000000.0,
+   "gross_profit": 44336000000.0,
+   "operating_income": 22444000000.0,
+   "fcf": -23686000000.0,
+   "buybacks": 206000000.0,
+   "dividends": 5787000000.0
+  }
+ ],
+ "revenue_cagr": 10.5,
+ "fcf_cagr": null,
+ "cagr_years": 3,
+ "margins": {
+  "gross": 65.8,
+  "operating": 33.3,
+  "net": 25.4,
+  "fcf": -35.2
+ },
+ "quarters": [
+  {
+   "period_end": "2025-08-31",
+   "revenue": 14926000000.0
+  },
+  {
+   "period_end": "2025-11-30",
+   "revenue": 16058000000.0
+  },
+  {
+   "period_end": "2026-02-28",
+   "revenue": 17190000000.0
+  },
+  {
+   "period_end": "2026-05-31",
+   "revenue": 19184000000.0
+  },
+  {
+   "period_end": "2026-08-31",
+   "revenue": 19345000000.0
+  }
+ ],
+ "fcf_ttm": -28720000000.0,
+ "fcf_basis": "last 4 reported quarters",
+ "implied_growth": null,
+ "assumptions": {
+  "discount_rate": 9.0,
+  "terminal_growth": 3.0,
+  "years": 10
+ },
+ "next_earnings": "2026-12-14",
+ "price_chart": [
+  {
+   "week": "2021-12-03",
+   "stock": 100.0,
+   "spx": 100.0
+  },
+  {
+   "week": "2021-12-10",
+   "stock": 116.3,
+   "spx": 103.8
+  },
+  {
+   "week": "2021-12-17",
+   "stock": 109.5,
+   "spx": 101.8
+  },
+  {
+   "week": "2021-12-24",
+   "stock": 101.7,
+   "spx": 104.1
+  },
+  {
+   "week": "2021-12-31",
+   "stock": 98.8,
+   "spx": 105.0
+  },
+  {
+   "week": "2022-01-07",
+   "stock": 99.5,
+   "spx": 103.1
+  },
+  {
+   "week": "2022-01-14",
+   "stock": 99.7,
+   "spx": 102.7
+  },
+  {
+   "week": "2022-01-21",
+   "stock": 93.5,
+   "spx": 96.9
+  },
+  {
+   "week": "2022-01-28",
+   "stock": 91.5,
+   "spx": 97.7
+  },
+  {
+   "week": "2022-02-04",
+   "stock": 93.4,
+   "spx": 99.2
+  },
+  {
+   "week": "2022-02-11",
+   "stock": 90.7,
+   "spx": 97.4
+  },
+  {
+   "week": "2022-02-18",
+   "stock": 84.8,
+   "spx": 95.8
+  },
+  {
+   "week": "2022-02-25",
+   "stock": 86.8,
+   "spx": 96.6
+  },
+  {
+   "week": "2022-03-04",
+   "stock": 87.0,
+   "spx": 95.4
+  },
+  {
+   "week": "2022-03-11",
+   "stock": 88.5,
+   "spx": 92.6
+  },
+  {
+   "week": "2022-03-18",
+   "stock": 92.9,
+   "spx": 98.3
+  },
+  {
+   "week": "2022-03-25",
+   "stock": 93.0,
+   "spx": 100.1
+  },
+  {
+   "week": "2022-04-01",
+   "stock": 93.3,
+   "spx": 100.2
+  },
+  {
+   "week": "2022-04-08",
+   "stock": 92.4,
+   "spx": 98.9
+  },
+  {
+   "week": "2022-04-15",
+   "stock": 90.7,
+   "spx": 96.8
+  },
+  {
+   "week": "2022-04-22",
+   "stock": 87.0,
+   "spx": 94.1
+  },
+  {
+   "week": "2022-04-29",
+   "stock": 83.8,
+   "spx": 91.0
+  },
+  {
+   "week": "2022-05-06",
+   "stock": 82.8,
+   "spx": 90.9
+  },
+  {
+   "week": "2022-05-13",
+   "stock": 81.3,
+   "spx": 88.7
+  },
+  {
+   "week": "2022-05-20",
+   "stock": 78.4,
+   "spx": 86.0
+  },
+  {
+   "week": "2022-05-27",
+   "stock": 83.1,
+   "spx": 91.6
+  },
+  {
+   "week": "2022-06-03",
+   "stock": 82.0,
+   "spx": 90.5
+  },
+  {
+   "week": "2022-06-10",
+   "stock": 76.7,
+   "spx": 86.0
+  },
+  {
+   "week": "2022-06-17",
+   "stock": 77.3,
+   "spx": 81.0
+  },
+  {
+   "week": "2022-06-24",
+   "stock": 80.7,
+   "spx": 86.2
+  },
+  {
+   "week": "2022-07-01",
+   "stock": 80.9,
+   "spx": 84.3
+  },
+  {
+   "week": "2022-07-08",
+   "stock": 82.1,
+   "spx": 85.9
+  },
+  {
+   "week": "2022-07-15",
+   "stock": 81.1,
+   "spx": 85.1
+  },
+  {
+   "week": "2022-07-22",
+   "stock": 85.9,
+   "spx": 87.3
+  },
+  {
+   "week": "2022-07-29",
+   "stock": 89.3,
+   "spx": 91.0
+  },
+  {
+   "week": "2022-08-05",
+   "stock": 88.7,
+   "spx": 91.3
+  },
+  {
+   "week": "2022-08-12",
+   "stock": 90.8,
+   "spx": 94.3
+  },
+  {
+   "week": "2022-08-19",
+   "stock": 90.2,
+   "spx": 93.2
+  },
+  {
+   "week": "2022-08-26",
+   "stock": 85.6,
+   "spx": 89.4
+  },
+  {
+   "week": "2022-09-02",
+   "stock": 85.7,
+   "spx": 86.5
+  },
+  {
+   "week": "2022-09-09",
+   "stock": 87.1,
+   "spx": 89.6
+  },
+  {
+   "week": "2022-09-16",
+   "stock": 79.0,
+   "spx": 85.3
+  },
+  {
+   "week": "2022-09-23",
+   "stock": 74.0,
+   "spx": 81.4
+  },
+  {
+   "week": "2022-09-30",
+   "stock": 70.0,
+   "spx": 79.0
+  },
+  {
+   "week": "2022-10-07",
+   "stock": 72.6,
+   "spx": 80.2
+  },
+  {
+   "week": "2022-10-14",
+   "stock": 74.1,
+   "spx": 78.9
+  },
+  {
+   "week": "2022-10-21",
+   "stock": 83.8,
+   "spx": 82.7
+  },
+  {
+   "week": "2022-10-28",
+   "stock": 89.2,
+   "spx": 86.0
+  },
+  {
+   "week": "2022-11-04",
+   "stock": 87.6,
+   "spx": 83.1
+  },
+  {
+   "week": "2022-11-11",
+   "stock": 89.6,
+   "spx": 88.0
+  },
+  {
+   "week": "2022-11-18",
+   "stock": 91.9,
+   "spx": 87.4
+  },
+  {
+   "week": "2022-11-25",
+   "stock": 95.4,
+   "spx": 88.7
+  },
+  {
+   "week": "2022-12-02",
+   "stock": 96.1,
+   "spx": 89.7
+  },
+  {
+   "week": "2022-12-09",
+   "stock": 92.1,
+   "spx": 86.7
+  },
+  {
+   "week": "2022-12-16",
+   "stock": 91.8,
+   "spx": 84.9
+  },
+  {
+   "week": "2022-12-23",
+   "stock": 93.2,
+   "spx": 84.7
+  },
+  {
+   "week": "2022-12-30",
+   "stock": 94.2,
+   "spx": 84.6
+  },
+  {
+   "week": "2023-01-06",
+   "stock": 98.8,
+   "spx": 85.8
+  },
+  {
+   "week": "2023-01-13",
+   "stock": 103.2,
+   "spx": 88.1
+  },
+  {
+   "week": "2023-01-20",
+   "stock": 101.0,
+   "spx": 87.5
+  },
+  {
+   "week": "2023-01-27",
+   "stock": 103.0,
+   "spx": 89.7
+  },
+  {
+   "week": "2023-02-03",
+   "stock": 103.7,
+   "spx": 91.1
+  },
+  {
+   "week": "2023-02-10",
+   "stock": 100.8,
+   "spx": 90.1
+  },
+  {
+   "week": "2023-02-17",
+   "stock": 101.0,
+   "spx": 89.9
+  },
+  {
+   "week": "2023-02-24",
+   "stock": 102.6,
+   "spx": 87.5
+  },
+  {
+   "week": "2023-03-03",
+   "stock": 103.3,
+   "spx": 89.1
+  },
+  {
+   "week": "2023-03-10",
+   "stock": 97.3,
+   "spx": 85.1
+  },
+  {
+   "week": "2023-03-17",
+   "stock": 98.7,
+   "spx": 86.3
+  },
+  {
+   "week": "2023-03-24",
+   "stock": 101.9,
+   "spx": 87.5
+  },
+  {
+   "week": "2023-03-31",
+   "stock": 107.5,
+   "spx": 90.5
+  },
+  {
+   "week": "2023-04-07",
+   "stock": 111.0,
+   "spx": 90.5
+  },
+  {
+   "week": "2023-04-14",
+   "stock": 111.2,
+   "spx": 91.2
+  },
+  {
+   "week": "2023-04-21",
+   "stock": 110.6,
+   "spx": 91.1
+  },
+  {
+   "week": "2023-04-28",
+   "stock": 110.1,
+   "spx": 91.9
+  },
+  {
+   "week": "2023-05-05",
+   "stock": 112.7,
+   "spx": 91.1
+  },
+  {
+   "week": "2023-05-12",
+   "stock": 113.7,
+   "spx": 90.9
+  },
+  {
+   "week": "2023-05-19",
+   "stock": 119.5,
+   "spx": 92.4
+  },
+  {
+   "week": "2023-05-26",
+   "stock": 121.0,
+   "spx": 92.7
+  },
+  {
+   "week": "2023-06-02",
+   "stock": 123.1,
+   "spx": 94.4
+  },
+  {
+   "week": "2023-06-09",
+   "stock": 127.7,
+   "spx": 94.7
+  },
+  {
+   "week": "2023-06-16",
+   "stock": 145.8,
+   "spx": 97.2
+  },
+  {
+   "week": "2023-06-23",
+   "stock": 137.9,
+   "spx": 95.8
+  },
+  {
+   "week": "2023-06-30",
+   "stock": 138.4,
+   "spx": 98.1
+  },
+  {
+   "week": "2023-07-07",
+   "stock": 133.2,
+   "spx": 96.9
+  },
+  {
+   "week": "2023-07-14",
+   "stock": 139.1,
+   "spx": 99.3
+  },
+  {
+   "week": "2023-07-21",
+   "stock": 137.2,
+   "spx": 100.0
+  },
+  {
+   "week": "2023-07-28",
+   "stock": 135.3,
+   "spx": 101.0
+  },
+  {
+   "week": "2023-08-04",
+   "stock": 133.5,
+   "spx": 98.7
+  },
+  {
+   "week": "2023-08-11",
+   "stock": 131.8,
+   "spx": 98.4
+  },
+  {
+   "week": "2023-08-18",
+   "stock": 135.8,
+   "spx": 96.3
+  },
+  {
+   "week": "2023-08-25",
+   "stock": 135.3,
+   "spx": 97.1
+  },
+  {
+   "week": "2023-09-01",
+   "stock": 141.0,
+   "spx": 99.5
+  },
+  {
+   "week": "2023-09-08",
+   "stock": 147.3,
+   "spx": 98.2
+  },
+  {
+   "week": "2023-09-15",
+   "stock": 132.8,
+   "spx": 98.1
+  },
+  {
+   "week": "2023-09-22",
+   "stock": 127.1,
+   "spx": 95.2
+  },
+  {
+   "week": "2023-09-29",
+   "stock": 123.5,
+   "spx": 94.5
+  },
+  {
+   "week": "2023-10-06",
+   "stock": 128.2,
+   "spx": 94.9
+  },
+  {
+   "week": "2023-10-13",
+   "stock": 126.7,
+   "spx": 95.4
+  },
+  {
+   "week": "2023-10-20",
+   "stock": 119.2,
+   "spx": 93.1
+  },
+  {
+   "week": "2023-10-27",
+   "stock": 118.2,
+   "spx": 90.7
+  },
+  {
+   "week": "2023-11-03",
+   "stock": 126.5,
+   "spx": 96.0
+  },
+  {
+   "week": "2023-11-10",
+   "stock": 132.3,
+   "spx": 97.3
+  },
+  {
+   "week": "2023-11-17",
+   "stock": 135.0,
+   "spx": 99.5
+  },
+  {
+   "week": "2023-11-24",
+   "stock": 136.1,
+   "spx": 100.5
+  },
+  {
+   "week": "2023-12-01",
+   "stock": 137.1,
+   "spx": 101.2
+  },
+  {
+   "week": "2023-12-08",
+   "stock": 133.0,
+   "spx": 101.5
+  },
+  {
+   "week": "2023-12-15",
+   "stock": 120.9,
+   "spx": 104.0
+  },
+  {
+   "week": "2023-12-22",
+   "stock": 124.3,
+   "spx": 104.8
+  },
+  {
+   "week": "2023-12-29",
+   "stock": 123.4,
+   "spx": 105.1
+  },
+  {
+   "week": "2024-01-05",
+   "stock": 120.2,
+   "spx": 103.5
+  },
+  {
+   "week": "2024-01-12",
+   "stock": 125.3,
+   "spx": 105.4
+  },
+  {
+   "week": "2024-01-19",
+   "stock": 128.9,
+   "spx": 106.6
+  },
+  {
+   "week": "2024-01-26",
+   "stock": 134.7,
+   "spx": 107.8
+  },
+  {
+   "week": "2024-02-02",
+   "stock": 136.1,
+   "spx": 109.3
+  },
+  {
+   "week": "2024-02-09",
+   "stock": 137.1,
+   "spx": 110.8
+  },
+  {
+   "week": "2024-02-16",
+   "stock": 130.8,
+   "spx": 110.3
+  },
+  {
+   "week": "2024-02-23",
+   "stock": 131.5,
+   "spx": 112.1
+  },
+  {
+   "week": "2024-03-01",
+   "stock": 133.7,
+   "spx": 113.2
+  },
+  {
+   "week": "2024-03-08",
+   "stock": 132.1,
+   "spx": 112.9
+  },
+  {
+   "week": "2024-03-15",
+   "stock": 147.5,
+   "spx": 112.8
+  },
+  {
+   "week": "2024-03-22",
+   "stock": 150.2,
+   "spx": 115.3
+  },
+  {
+   "week": "2024-03-29",
+   "stock": 147.6,
+   "spx": 115.8
+  },
+  {
+   "week": "2024-04-05",
+   "stock": 146.8,
+   "spx": 114.7
+  },
+  {
+   "week": "2024-04-12",
+   "stock": 142.8,
+   "spx": 112.9
+  },
+  {
+   "week": "2024-04-19",
+   "stock": 135.4,
+   "spx": 109.4
+  },
+  {
+   "week": "2024-04-26",
+   "stock": 138.2,
+   "spx": 112.4
+  },
+  {
+   "week": "2024-05-03",
+   "stock": 136.5,
+   "spx": 113.0
+  },
+  {
+   "week": "2024-05-10",
+   "stock": 137.5,
+   "spx": 115.1
+  },
+  {
+   "week": "2024-05-17",
+   "stock": 145.6,
+   "spx": 116.9
+  },
+  {
+   "week": "2024-05-24",
+   "stock": 144.9,
+   "spx": 116.9
+  },
+  {
+   "week": "2024-05-31",
+   "stock": 138.1,
+   "spx": 116.3
+  },
+  {
+   "week": "2024-06-07",
+   "stock": 148.4,
+   "spx": 117.8
+  },
+  {
+   "week": "2024-06-14",
+   "stock": 162.8,
+   "spx": 119.7
+  },
+  {
+   "week": "2024-06-21",
+   "stock": 166.8,
+   "spx": 120.4
+  },
+  {
+   "week": "2024-06-28",
+   "stock": 166.4,
+   "spx": 120.3
+  },
+  {
+   "week": "2024-07-05",
+   "stock": 170.7,
+   "spx": 122.7
+  },
+  {
+   "week": "2024-07-12",
+   "stock": 171.1,
+   "spx": 123.7
+  },
+  {
+   "week": "2024-07-19",
+   "stock": 163.8,
+   "spx": 121.3
+  },
+  {
+   "week": "2024-07-26",
+   "stock": 164.3,
+   "spx": 120.3
+  },
+  {
+   "week": "2024-08-02",
+   "stock": 157.6,
+   "spx": 117.8
+  },
+  {
+   "week": "2024-08-09",
+   "stock": 156.1,
+   "spx": 117.8
+  },
+  {
+   "week": "2024-08-16",
+   "stock": 162.5,
+   "spx": 122.4
+  },
+  {
+   "week": "2024-08-23",
+   "stock": 164.5,
+   "spx": 124.2
+  },
+  {
+   "week": "2024-08-30",
+   "stock": 167.0,
+   "spx": 124.5
+  },
+  {
+   "week": "2024-09-06",
+   "stock": 167.6,
+   "spx": 119.2
+  },
+  {
+   "week": "2024-09-13",
+   "stock": 191.5,
+   "spx": 124.0
+  },
+  {
+   "week": "2024-09-20",
+   "stock": 198.6,
+   "spx": 125.7
+  },
+  {
+   "week": "2024-09-27",
+   "stock": 199.5,
+   "spx": 126.4
+  },
+  {
+   "week": "2024-10-04",
+   "stock": 202.0,
+   "spx": 126.7
+  },
+  {
+   "week": "2024-10-11",
+   "stock": 208.2,
+   "spx": 128.1
+  },
+  {
+   "week": "2024-10-18",
+   "stock": 207.0,
+   "spx": 129.2
+  },
+  {
+   "week": "2024-10-25",
+   "stock": 205.6,
+   "spx": 128.0
+  },
+  {
+   "week": "2024-11-01",
+   "stock": 201.4,
+   "spx": 126.2
+  },
+  {
+   "week": "2024-11-08",
+   "stock": 224.2,
+   "spx": 132.1
+  },
+  {
+   "week": "2024-11-15",
+   "stock": 217.7,
+   "spx": 129.4
+  },
+  {
+   "week": "2024-11-22",
+   "stock": 227.8,
+   "spx": 131.5
+  },
+  {
+   "week": "2024-11-29",
+   "stock": 219.0,
+   "spx": 132.9
+  },
+  {
+   "week": "2024-12-06",
+   "stock": 227.1,
+   "spx": 134.2
+  },
+  {
+   "week": "2024-12-13",
+   "stock": 205.4,
+   "spx": 133.3
+  },
+  {
+   "week": "2024-12-20",
+   "stock": 201.0,
+   "spx": 130.7
+  },
+  {
+   "week": "2024-12-27",
+   "stock": 200.2,
+   "spx": 131.6
+  },
+  {
+   "week": "2025-01-03",
+   "stock": 197.1,
+   "spx": 130.9
+  },
+  {
+   "week": "2025-01-10",
+   "stock": 183.5,
+   "spx": 128.4
+  },
+  {
+   "week": "2025-01-17",
+   "stock": 191.3,
+   "spx": 132.1
+  },
+  {
+   "week": "2025-01-24",
+   "stock": 218.1,
+   "spx": 134.4
+  },
+  {
+   "week": "2025-01-31",
+   "stock": 202.0,
+   "spx": 133.1
+  },
+  {
+   "week": "2025-02-07",
+   "stock": 207.2,
+   "spx": 132.8
+  },
+  {
+   "week": "2025-02-14",
+   "stock": 206.8,
+   "spx": 134.7
+  },
+  {
+   "week": "2025-02-21",
+   "stock": 199.3,
+   "spx": 132.5
+  },
+  {
+   "week": "2025-02-28",
+   "stock": 197.2,
+   "spx": 131.2
+  },
+  {
+   "week": "2025-03-07",
+   "stock": 184.3,
+   "spx": 127.1
+  },
+  {
+   "week": "2025-03-14",
+   "stock": 177.3,
+   "spx": 124.2
+  },
+  {
+   "week": "2025-03-21",
+   "stock": 180.8,
+   "spx": 124.9
+  },
+  {
+   "week": "2025-03-28",
+   "stock": 167.3,
+   "spx": 123.0
+  },
+  {
+   "week": "2025-04-04",
+   "stock": 152.3,
+   "spx": 111.8
+  },
+  {
+   "week": "2025-04-11",
+   "stock": 157.8,
+   "spx": 118.2
+  },
+  {
+   "week": "2025-04-18",
+   "stock": 153.3,
+   "spx": 116.4
+  },
+  {
+   "week": "2025-04-25",
+   "stock": 165.1,
+   "spx": 121.7
+  },
+  {
+   "week": "2025-05-02",
+   "stock": 179.7,
+   "spx": 125.3
+  },
+  {
+   "week": "2025-05-09",
+   "stock": 179.2,
+   "spx": 124.7
+  },
+  {
+   "week": "2025-05-16",
+   "stock": 191.3,
+   "spx": 131.3
+  },
+  {
+   "week": "2025-05-23",
+   "stock": 185.9,
+   "spx": 127.9
+  },
+  {
+   "week": "2025-05-30",
+   "stock": 197.3,
+   "spx": 130.3
+  },
+  {
+   "week": "2025-06-06",
+   "stock": 207.4,
+   "spx": 132.2
+  },
+  {
+   "week": "2025-06-13",
+   "stock": 256.5,
+   "spx": 131.7
+  },
+  {
+   "week": "2025-06-20",
+   "stock": 244.6,
+   "spx": 131.5
+  },
+  {
+   "week": "2025-06-27",
+   "stock": 250.6,
+   "spx": 136.0
+  },
+  {
+   "week": "2025-07-04",
+   "stock": 282.9,
+   "spx": 138.4
+  },
+  {
+   "week": "2025-07-11",
+   "stock": 275.4,
+   "spx": 137.9
+  },
+  {
+   "week": "2025-07-18",
+   "stock": 293.2,
+   "spx": 138.7
+  },
+  {
+   "week": "2025-07-25",
+   "stock": 292.8,
+   "spx": 140.8
+  },
+  {
+   "week": "2025-08-01",
+   "stock": 292.0,
+   "spx": 137.4
+  },
+  {
+   "week": "2025-08-08",
+   "stock": 298.7,
+   "spx": 140.8
+  },
+  {
+   "week": "2025-08-15",
+   "stock": 296.6,
+   "spx": 142.1
+  },
+  {
+   "week": "2025-08-22",
+   "stock": 282.3,
+   "spx": 142.5
+  },
+  {
+   "week": "2025-08-29",
+   "stock": 270.1,
+   "spx": 142.3
+  },
+  {
+   "week": "2025-09-05",
+   "stock": 278.1,
+   "spx": 142.8
+  },
+  {
+   "week": "2025-09-12",
+   "stock": 349.0,
+   "spx": 145.1
+  },
+  {
+   "week": "2025-09-19",
+   "stock": 368.7,
+   "spx": 146.8
+  },
+  {
+   "week": "2025-09-26",
+   "stock": 338.6,
+   "spx": 146.4
+  },
+  {
+   "week": "2025-10-03",
+   "stock": 341.8,
+   "spx": 148.0
+  },
+  {
+   "week": "2025-10-10",
+   "stock": 350.5,
+   "spx": 144.4
+  },
+  {
+   "week": "2025-10-17",
+   "stock": 348.6,
+   "spx": 146.8
+  },
+  {
+   "week": "2025-10-24",
+   "stock": 339.0,
+   "spx": 149.6
+  },
+  {
+   "week": "2025-10-31",
+   "stock": 314.2,
+   "spx": 150.7
+  },
+  {
+   "week": "2025-11-07",
+   "stock": 286.3,
+   "spx": 148.3
+  },
+  {
+   "week": "2025-11-14",
+   "stock": 266.7,
+   "spx": 148.4
+  },
+  {
+   "week": "2025-11-21",
+   "stock": 237.8,
+   "spx": 145.5
+  },
+  {
+   "week": "2025-11-28",
+   "stock": 241.6,
+   "spx": 150.9
+  },
+  {
+   "week": "2025-12-05",
+   "stock": 260.3,
+   "spx": 151.4
+  },
+  {
+   "week": "2025-12-12",
+   "stock": 227.3,
+   "spx": 150.4
+  },
+  {
+   "week": "2025-12-19",
+   "stock": 229.7,
+   "spx": 150.6
+  },
+  {
+   "week": "2025-12-26",
+   "stock": 236.9,
+   "spx": 152.7
+  },
+  {
+   "week": "2026-01-02",
+   "stock": 234.2,
+   "spx": 151.1
+  },
+  {
+   "week": "2026-01-09",
+   "stock": 238.2,
+   "spx": 153.5
+  },
+  {
+   "week": "2026-01-16",
+   "stock": 229.3,
+   "spx": 152.9
+  },
+  {
+   "week": "2026-01-23",
+   "stock": 212.5,
+   "spx": 152.4
+  },
+  {
+   "week": "2026-01-30",
+   "stock": 197.4,
+   "spx": 152.9
+  },
+  {
+   "week": "2026-02-06",
+   "stock": 171.3,
+   "spx": 152.7
+  },
+  {
+   "week": "2026-02-13",
+   "stock": 192.1,
+   "spx": 150.6
+  },
+  {
+   "week": "2026-02-20",
+   "stock": 177.7,
+   "spx": 152.2
+  },
+  {
+   "week": "2026-02-27",
+   "stock": 174.4,
+   "spx": 151.6
+  },
+  {
+   "week": "2026-03-06",
+   "stock": 183.5,
+   "spx": 148.5
+  },
+  {
+   "week": "2026-03-13",
+   "stock": 186.1,
+   "spx": 146.1
+  },
+  {
+   "week": "2026-03-20",
+   "stock": 179.6,
+   "spx": 143.4
+  },
+  {
+   "week": "2026-03-27",
+   "stock": 167.6,
+   "spx": 140.3
+  },
+  {
+   "week": "2026-04-03",
+   "stock": 175.6,
+   "spx": 145.0
+  },
+  {
+   "week": "2026-04-10",
+   "stock": 166.2,
+   "spx": 150.2
+  },
+  {
+   "week": "2026-04-17",
+   "stock": 210.8,
+   "spx": 157.0
+  },
+  {
+   "week": "2026-04-24",
+   "stock": 208.6,
+   "spx": 157.9
+  },
+  {
+   "week": "2026-05-01",
+   "stock": 206.9,
+   "spx": 159.3
+  },
+  {
+   "week": "2026-05-08",
+   "stock": 235.9,
+   "spx": 163.0
+  },
+  {
+   "week": "2026-05-15",
+   "stock": 232.3,
+   "spx": 163.2
+  },
+  {
+   "week": "2026-05-22",
+   "stock": 231.2,
+   "spx": 164.7
+  },
+  {
+   "week": "2026-05-29",
+   "stock": 271.8,
+   "spx": 167.0
+  },
+  {
+   "week": "2026-06-05",
+   "stock": 257.2,
+   "spx": 162.7
+  },
+  {
+   "week": "2026-06-12",
+   "stock": 221.7,
+   "spx": 163.7
+  },
+  {
+   "week": "2026-06-19",
+   "stock": 221.9,
+   "spx": 165.3
+  },
+  {
+   "week": "2026-06-26",
+   "stock": 178.8,
+   "spx": 162.0
+  },
+  {
+   "week": "2026-07-03",
+   "stock": 168.9,
+   "spx": 164.9
+  },
+  {
+   "week": "2026-07-10",
+   "stock": 169.9,
+   "spx": 166.9
+  },
+  {
+   "week": "2026-07-17",
+   "stock": 152.7,
+   "spx": 164.3
+  },
+  {
+   "week": "2026-07-24",
+   "stock": 138.9,
+   "spx": 163.3
+  },
+  {
+   "week": "2026-07-31",
+   "stock": 156.9,
+   "spx": 165.0
+  },
+  {
+   "week": "2026-08-07",
+   "stock": 177.6,
+   "spx": 170.9
+  },
+  {
+   "week": "2026-08-14",
+   "stock": 181.8,
+   "spx": 171.6
+  },
+  {
+   "week": "2026-08-21",
+   "stock": 176.9,
+   "spx": 169.1
+  },
+  {
+   "week": "2026-08-28",
+   "stock": 182.2,
+   "spx": 169.9
+  },
+  {
+   "week": "2026-09-04",
+   "stock": 191.8,
+   "spx": 170.1
+  },
+  {
+   "week": "2026-09-11",
+   "stock": 181.6,
+   "spx": 168.7
+  },
+  {
+   "week": "2026-09-18",
+   "stock": 178.3,
+   "spx": 168.6
+  },
+  {
+   "week": "2026-09-25",
+   "stock": 165.6,
+   "spx": 170.6
+  },
+  {
+   "week": "2026-10-02",
+   "stock": 171.9,
+   "spx": 170.2
+  },
+  {
+   "week": "2026-10-09",
+   "stock": 171.5,
+   "spx": 172.1
+  },
+  {
+   "week": "2026-10-16",
+   "stock": 155.5,
+   "spx": 168.8
+  },
+  {
+   "week": "2026-10-23",
+   "stock": 153.0,
+   "spx": 168.0
+  },
+  {
+   "week": "2026-10-30",
+   "stock": 158.4,
+   "spx": 167.0
+  },
+  {
+   "week": "2026-11-06",
+   "stock": 140.8,
+   "spx": 162.5
+  },
+  {
+   "week": "2026-11-13",
+   "stock": 152.0,
+   "spx": 166.6
+  },
+  {
+   "week": "2026-11-20",
+   "stock": 122.7,
+   "spx": 152.3
+  },
+  {
+   "week": "2026-11-27",
+   "stock": 129.9,
+   "spx": 160.8
+  },
+  {
+   "week": "2026-12-04",
+   "stock": 118.2,
+   "spx": 160.8
+  }
+ ],
+ "shares_out": 3117708046,
+ "employees": 141000,
+ "latest_quarter_in_data": "2026-08-31",
+ "business_summary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas.",
+ "source": "Yahoo Finance (company financials, prices)"
+}

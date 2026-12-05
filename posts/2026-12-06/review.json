@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "ORCL was in this week's news (WSJ OpenAI revenue report, -9.4/9.5% Fri, first close under $100 since May 2023). It was not a deep dive in the last 12 weeks (only NVDA and MDT before it). Segments match Q1 FY27 (Cloud $11.6B of $19.3B, about 60%). Takeaways match deepdive_data (CAGR 10.5%, Q +29.6%, margins 65.8/25.4, debt $169.1B, cash $37.1B, dividends $5.79B, P/E 15.3, FCF TTM -$28.7B). The bull points are confirmed: RPO $664B up $209B, OCI +121%, FY27 at least $90B guidance, multicloud DB +353%. So are the bear points: $300B is about 45% of backlog, S&P cut to BBB- (in July), record CDS of 371bp, Q1 FCF -$5.4B. Both sides are specific and balanced, and nothing gives a verdict. Watch dates are supported: Barchart gives Dec 14 after the close, though Oracle had not confirmed it, and futures fully price a 25bp hike on Dec 9. Optional precision: Barchart says FCF should turn positive in the 'second half of fiscal 2028' (Dec 2027 to May 2028), not calendar 2028. Slides are clean."
+}

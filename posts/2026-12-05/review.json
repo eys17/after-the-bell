@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 10 why lines check out against sources and daily moves: BE (Bloomberg report on SpaceX Starbase permit filing, +18% Mon and Tue), PANW (Mon RSA rumour unproven per TIKR), CRWD (Cloud Security ARR passed $1B, +8.3% Mon), the 2 Dec NSA/CISA/ONCD statement behind Thu's cyber rally, FTNT Scotiabank upgrade Fri (+8.3%), DXCM draft LCD extends cover to non-insulin type 2 but narrower than hoped (Thu), CPRT Q1 net income -19% on Tue 1 Dec with ACV closed 16 Oct, FISV Guggenheim neutral (-~5% Mon), Macau Nov GGR -11% (1 Dec). Fun fact matches 24/7 Wall St exactly ($50,001 low at 3:30am Fri, lowest since Aug 2024, -16% wk, -43% yr). Story matches the wrap (OpenAI ~$50B run-rate below target, payrolls -6,000, S&P -1.47% Fri). Fed decision Wed 9 Dec, with futures fully pricing a 25bp hike, and CPI Thu 10 Dec are both confirmed. Day labels match the approved daily posts, and the slides are clean. The FFIV and COIN source pages could not be opened (permission timeouts). Their moves fit the confirmed Thu encryption and bitcoin selloff."
+}

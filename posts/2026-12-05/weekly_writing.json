@@ -1,0 +1,106 @@
+{
+ "headline": "OpenAI worry wipes out the week's gains",
+ "headline_em": "OpenAI worry",
+ "context": "Security stocks soared on an encryption warning, but a report on OpenAI's sales and a surprise drop in US jobs erased the S&P 500's gains on Friday.",
+ "context_source": "https://orientink.substack.com/p/ai-selloff-erases-weeks-gains-as",
+ "fun_fact": {
+  "text": "Bitcoin fell to within a dollar of $50,000 early Friday, its lowest price since August 2024. It was down 16% for the week and 43% for the year.",
+  "source": "https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/",
+  "source_name": "24/7 Wall St."
+ },
+ "days_title": "Steady gains, then a Friday slide",
+ "day_labels": {
+  "2026-11-30": "AI stocks bounce to end November",
+  "2026-12-01": "AI stocks start December strongly",
+  "2026-12-02": "Chips slide, health care rises",
+  "2026-12-03": "Encryption scare lifts cyber",
+  "2026-12-04": "OpenAI sales worry sinks chips"
+ },
+ "numbers_title": "Flat index, but 58% of stocks rose",
+ "why": {
+  "BE": {
+   "text": "Reports said SpaceX plans to use its fuel cells to power an AI data centre. It rose 18% Mon and Tue.",
+   "sources": [
+    "https://in.investing.com/news/stock-market-news/bloom-energy-soars-18-as-spacex-emerges-as-potential-major-customer-5731035",
+    "https://www.fool.com/investing/2026/12/01/why-bloom-energy-exploded-higher-today/"
+   ]
+  },
+  "FTNT": {
+   "text": "Jumped 11% Thu as an NSA encryption warning lifted security stocks; Scotiabank upgraded it Friday.",
+   "sources": [
+    "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+    "https://unusualwhales.com/news/fortinet-stock-extends-gain-scotiabank-upgrade-2026-12-04",
+    "https://seekingalpha.com/news/4679670-fortinet-receives-upgrade-due-to-post-quantum-cryptography-development-scotiabank"
+   ]
+  },
+  "PANW": {
+   "text": "Rose 10% Mon on unproven chatter that AI could crack encryption, then 14% Thu after an NSA warning.",
+   "sources": [
+    "https://startupfortune.com/palo-alto-and-cloudflare-jump-11-while-an-rsa-rumor-remains-unproven/",
+    "https://www.tradingview.com/news/benzinga:82a85f9a4094b:0-why-is-palo-alto-networks-stock-soaring-thursday/"
+   ]
+  },
+  "CRWD": {
+   "text": "Rose 8% Mon as cloud security sales passed $1B a year, then 13.5% Thu after the NSA encryption warning.",
+   "sources": [
+    "https://fool.com/investing/2026/11/30/why-crowdstrike-stock-rocketed-higher-today",
+    "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/"
+   ]
+  },
+  "FFIV": {
+   "text": "No company news. Jumped 18% Thu with security stocks after the NSA encryption warning.",
+   "sources": [
+    "https://unusualwhales.com/news/why-is-ffiv-stock-up-today-cybersecurity-rally-encryption-2026-12-03",
+    "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
+   ]
+  },
+  "DXCM": {
+   "text": "Fell 16% Thu after a draft Medicare plan widened cover for glucose monitors less than hoped.",
+   "sources": [
+    "https://www.ibtimes.com.au/dexcom-shares-plunge-medicare-cgm-coverage-proposal-1879765"
+   ]
+  },
+  "COIN": {
+   "text": "Bitcoin slid towards $50,000 on fears that weaker encryption could expose digital coins.",
+   "sources": [
+    "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+    "https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/"
+   ]
+  },
+  "CPRT": {
+   "text": "Quarterly profit fell 19% in Tuesday's results, its first since buying ACV. It fell on four days.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/copart-reports-first-quarter-fiscal-113000260.html",
+    "https://www.tradingview.com/news/tradingview:9d4a83eb9e89e:0-copart-revenue-rises-4-8-as-first-quarter-net-income-falls-19/"
+   ]
+  },
+  "FISV": {
+   "text": "Fell almost 5% Mon as Guggenheim started covering it at neutral. It fell every day; FIS also slid.",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/why-fiserv-stock-suffered-case-012329456.html"
+   ]
+  },
+  "LVS": {
+   "text": "No company news for Monday's 6% drop. Macau's November casino takings then fell 11%; Wynn fell too.",
+   "sources": [
+    "https://www.trefis.com/stock/lvs/articles/630119/why-did-las-vegas-sands-stock-fall/2026-12-01",
+    "https://www.casino.org/news/macau-losing-streak-hits-six-months-november-revenue-drops-11/"
+   ]
+  }
+ },
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "Markets expect the Fed to raise interest rates on 9 December.",
+   "source": "https://tradingkey.com/analysis/commodities/metal/262335505-us-december-fomc-preview-weak-payrolls-fed-hike-expectations-gold-tradingkey"
+  },
+  {
+   "when": "Thu",
+   "title": "US inflation figures",
+   "text": "November's consumer price figures come out on 10 December.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "question": "Is the OpenAI worry a blip, or the start of something bigger?"
+}
