@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-07",
+ "generated_utc": "2026-12-07T22:04:39+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7222.54,
+   "chg": -1.02
+  },
+  "Nasdaq": {
+   "close": 23826.04,
+   "chg": -1.49
+  },
+  "Dow": {
+   "close": 50420.61,
+   "chg": -0.67
+  }
+ },
+ "breadth_up": 134,
+ "breadth_down": 365,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data",
+   "close": 98.55,
+   "chg": 7.92,
+   "sub_industry_peers": {
+    "CBOE": 3.31,
+    "FDS": -1.37,
+    "SPGI": 1.32,
+    "MCO": 1.09
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "sub_industry": "Cable & Satellite",
+   "close": 160.02,
+   "chg": 6.47,
+   "sub_industry_peers": {
+    "CMCSA": 2.9
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Specialized Consumer Services",
+   "close": 180.59,
+   "chg": 5.37,
+   "sub_industry_peers": {},
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "close": 90.83,
+   "chg": -11.35,
+   "sub_industry_peers": {
+    "STX": -6.17,
+    "DELL": -5.92,
+    "SMCI": -5.91,
+    "WDC": -5.33
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers",
+   "close": 368.12,
+   "chg": -10.36,
+   "sub_industry_peers": {
+    "F": 1.09,
+    "GM": -0.05
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "close": 195.27,
+   "chg": -9.39,
+   "sub_industry_peers": {
+    "VRT": -8.76,
+    "ETN": -4.25,
+    "ROK": -2.93,
+    "AME": -2.36
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Communication Services",
+   0.98
+  ],
+  [
+   "Health Care",
+   0.06
+  ],
+  [
+   "Consumer Staples",
+   -0.38
+  ],
+  [
+   "Utilities",
+   -0.42
+  ],
+  [
+   "Financials",
+   -0.52
+  ],
+  [
+   "Real Estate",
+   -0.66
+  ],
+  [
+   "Energy",
+   -0.87
+  ],
+  [
+   "Consumer Discretionary",
+   -0.96
+  ],
+  [
+   "Industrials",
+   -1.7
+  ],
+  [
+   "Materials",
+   -1.75
+  ],
+  [
+   "Information Technology",
+   -2.79
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

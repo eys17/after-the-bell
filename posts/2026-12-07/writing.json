@@ -1,0 +1,62 @@
+{
+  "headline": "Chips and Tesla drag stocks before the Fed",
+  "headline_em": "Tesla",
+  "context": "Chip stocks fell on Nvidia worries and a gloomy memory call, Tesla sank as SpaceX merger talks ended, and traders waited for the Fed.",
+  "chart_title": "Tech fell most; only two sectors rose",
+  "why": {
+    "COIN": {
+      "text": "Crypto stocks bounced back with bitcoin after a weekend sell-off on fears that AI could weaken digital security.",
+      "sources": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+        "https://api.finexus.net/api/news/earnings/133719/html"
+      ]
+    },
+    "CHTR": {
+      "text": "Bosses said the Cox takeover is on track, with fewer broadband customers lost. Comcast rose too.",
+      "sources": [
+        "https://www.gurufocus.com/news/9243026/charter-communications-chtr-shares-rebound-6-as-cox-integration-gains-traction"
+      ]
+    },
+    "DASH": {
+      "text": "Widened its drone delivery deal with Wing, owned by Google's parent Alphabet, to more US cities.",
+      "sources": [
+        "https://www.rttnews.com/3721031/doordash-stock-rises-5-on-expanded-partnership-with-wing.aspx"
+      ]
+    },
+    "SNDK": {
+      "text": "Memory chip makers slid after a Bernstein analyst warned memory prices could peak within a year. Seagate and Western Digital fell too.",
+      "sources": [
+        "https://cryptobriefing.com/sandisk-stock-drops-bernstein-memory-call/",
+        "https://www.gurufocus.com/news/9242546/sandisk-sndk-shares-slide-10-as-memory-stocks-sell-off"
+      ]
+    },
+    "TSLA": {
+      "text": "Tesla and SpaceX ended talks to merge, saying they could not agree on terms. Other carmakers barely moved.",
+      "sources": [
+        "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+      ]
+    },
+    "BE": {
+      "text": "No company news. It gave back part of a strong five-day run, and power-equipment peers like Vertiv fell too.",
+      "sources": [
+        "https://www.gurufocus.com/news/9242547/bloom-energy-be-stock-falls-9-after-32-fiveday-rally"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Wed",
+      "title": "Fed rate decision",
+      "text": "Traders largely expect the Fed to raise interest rates.",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+    },
+    {
+      "when": "Thu",
+      "title": "US inflation data",
+      "text": "November consumer prices, out the morning after the Fed decides.",
+      "source": "https://www.cmcmarkets.com/en-sg/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+    }
+  ],
+  "question": "Will Wednesday's Fed decision calm the market or shake it further?"
+}

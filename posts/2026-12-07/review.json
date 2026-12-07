@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons are confirmed by Dec 7 sources: COIN (bitcoin rebound after the weekend AI/quantum encryption scare), CHTR (Cox integration, broadband losses halved), DASH (expanded Wing deal), SNDK (Bernstein memory-peak call; STX and WDC also fell), TSLA (SpaceX talks ended, no agreement on terms), BE (no company news, gave back a 32% five-day run). Sources confirm the Fed decision on Wed Dec 9 with a widely expected 25bp hike and November CPI on Thu Dec 10. All slides are clean."
+}

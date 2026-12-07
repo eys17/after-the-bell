@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-07",
+ "date_label": "Mon 7 Dec 2026",
+ "headline": "Chips and Tesla drag stocks before the Fed",
+ "headline_em": "Tesla",
+ "context": "Chip stocks fell on Nvidia worries and a gloomy memory call, Tesla sank as SpaceX merger talks ended, and traders waited for the Fed.",
+ "spx_close": 7222.54,
+ "spx_chg": -1.02,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 23826.04,
+   "chg": -1.49
+  },
+  "Dow": {
+   "close": 50420.61,
+   "chg": -0.67
+  }
+ },
+ "breadth_up": 134,
+ "breadth_down": 365,
+ "winners": [
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "chg": 7.92,
+   "why": "Crypto stocks bounced back with bitcoin after a weekend sell-off on fears that AI could weaken digital security."
+  },
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "chg": 6.47,
+   "why": "Bosses said the Cox takeover is on track, with fewer broadband customers lost. Comcast rose too."
+  },
+  {
+   "ticker": "DASH",
+   "name": "DoorDash",
+   "chg": 5.37,
+   "why": "Widened its drone delivery deal with Wing, owned by Google's parent Alphabet, to more US cities."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "chg": -11.35,
+   "why": "Memory chip makers slid after a Bernstein analyst warned memory prices could peak within a year. Seagate and Western Digital fell too."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "chg": -10.36,
+   "why": "Tesla and SpaceX ended talks to merge, saying they could not agree on terms. Other carmakers barely moved."
+  },
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "chg": -9.39,
+   "why": "No company news. It gave back part of a strong five-day run, and power-equipment peers like Vertiv fell too."
+  }
+ ],
+ "sectors": [
+  [
+   "Communication",
+   0.98
+  ],
+  [
+   "Health Care",
+   0.06
+  ],
+  [
+   "Consumer Staples",
+   -0.38
+  ],
+  [
+   "Utilities",
+   -0.42
+  ],
+  [
+   "Financials",
+   -0.52
+  ],
+  [
+   "Real Estate",
+   -0.66
+  ],
+  [
+   "Energy",
+   -0.87
+  ],
+  [
+   "Consumer Discr.",
+   -0.96
+  ],
+  [
+   "Industrials",
+   -1.7
+  ],
+  [
+   "Materials",
+   -1.75
+  ],
+  [
+   "Tech",
+   -2.79
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech fell most; only two sectors rose",
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "Traders largely expect the Fed to raise interest rates.",
+   "source": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+  },
+  {
+   "when": "Thu",
+   "title": "US inflation data",
+   "text": "November consumer prices, out the morning after the Fed decides.",
+   "source": "https://www.cmcmarkets.com/en-sg/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+  }
+ ],
+ "question": "Will Wednesday's Fed decision calm the market or shake it further?"
+}
