@@ -1,0 +1,64 @@
+{
+  "headline": "Cable and software lead a pre-Fed bounce",
+  "headline_em": "Cable",
+  "context": "Software and cable stocks led a rebound that outweighed weaker chipmakers, as investors waited for Wednesday's Fed rate decision.",
+  "chart_title": "Media and tech up, utilities lag",
+  "why": {
+    "CHTR": {
+      "text": "AT&T's boss said its broadband sign-ups will be lighter this quarter, easing pressure on cable. Comcast rose too.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html",
+        "https://longbridge.com/en/news/308108109"
+      ]
+    },
+    "APP": {
+      "text": "Stifel started covering the stock with a Buy rating, and its bosses spoke at a Nasdaq investor conference in London.",
+      "sources": [
+        "https://api.finexus.net/api/news/earnings/134981/html",
+        "https://tickeron.com/blogs/why-is-applovin-corporation-app-stock-up-9-56-today-58376/"
+      ]
+    },
+    "FTNT": {
+      "text": "Cybersecurity stocks bounced back after Monday's tech sell-off. Mizuho and Wedbush both raised their valuations of the shares.",
+      "sources": [
+        "https://www.fool.com/investing/2026/12/08/why-fortinet-stock-rallied-on-tuesday/"
+      ]
+    },
+    "AZO": {
+      "text": "Quarterly profit beat forecasts ($37.51 a share vs $35.24 expected), yet shares fell. Rival O'Reilly slipped too.",
+      "sources": [
+        "https://www.investing.com/news/earnings/autozone-stock-rises-premarket-after-q1-beat-5073320",
+        "https://trendandticker.com/news/markets/autos/2026-12-08/autozone-azo-q1-fiscal-2027-eps-buybacks-lifo-margin"
+      ]
+    },
+    "JKHY": {
+      "text": "Its CEO warned that spending on AI, cybersecurity and quantum-safe tech could add costs in coming years. Fiserv fell too.",
+      "sources": [
+        "https://www.tipranks.com/news/the-fly/jack-henry-dip-due-to-quantum-cost-comments-from-ceo-says-baird-thefly-news",
+        "https://api.finexus.net/api/news/earnings/135033/html"
+      ]
+    },
+    "ALB": {
+      "text": "It will permanently close its idle Kemerton lithium plant in Australia, taking charges of up to $2.6bn.",
+      "sources": [
+        "https://www.gurufocus.com/news/9245254/albemarle-alb-stock-is-down-51-today-kemerton-closure-26b-charge",
+        "https://api.finexus.net/api/news/earnings/135055/html"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Wed",
+      "title": "Fed rate decision",
+      "text": "A quarter-point rate rise is widely expected, at 2pm New York time.",
+      "source": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08"
+    },
+    {
+      "when": "Wed",
+      "title": "Broadcom and Adobe results",
+      "text": "A big AI chipmaker and a big software name report after the close.",
+      "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    }
+  ],
+  "question": "Will Wednesday's Fed decision keep the bounce going?"
+}

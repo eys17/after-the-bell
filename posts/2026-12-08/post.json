@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-08",
+ "date_label": "Tue 8 Dec 2026",
+ "headline": "Cable and software lead a pre-Fed bounce",
+ "headline_em": "Cable",
+ "context": "Software and cable stocks led a rebound that outweighed weaker chipmakers, as investors waited for Wednesday's Fed rate decision.",
+ "spx_close": 7257.08,
+ "spx_chg": 0.48,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24026.11,
+   "chg": 0.84
+  },
+  "Dow": {
+   "close": 50738.8,
+   "chg": 0.63
+  }
+ },
+ "breadth_up": 223,
+ "breadth_down": 278,
+ "winners": [
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "chg": 11.48,
+   "why": "AT&T's boss said its broadband sign-ups will be lighter this quarter, easing pressure on cable. Comcast rose too."
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "chg": 11.4,
+   "why": "Stifel started covering the stock with a Buy rating, and its bosses spoke at a Nasdaq investor conference in London."
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "chg": 9.6,
+   "why": "Cybersecurity stocks bounced back after Monday's tech sell-off. Mizuho and Wedbush both raised their valuations of the shares."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "chg": -6.74,
+   "why": "Quarterly profit beat forecasts ($37.51 a share vs $35.24 expected), yet shares fell. Rival O'Reilly slipped too."
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "chg": -6.47,
+   "why": "Its CEO warned that spending on AI, cybersecurity and quantum-safe tech could add costs in coming years. Fiserv fell too."
+  },
+  {
+   "ticker": "ALB",
+   "name": "Albemarle Corporation",
+   "chg": -5.58,
+   "why": "It will permanently close its idle Kemerton lithium plant in Australia, taking charges of up to $2.6bn."
+  }
+ ],
+ "sectors": [
+  [
+   "Communication",
+   1.03
+  ],
+  [
+   "Tech",
+   0.67
+  ],
+  [
+   "Energy",
+   0.46
+  ],
+  [
+   "Financials",
+   0.12
+  ],
+  [
+   "Real Estate",
+   -0.17
+  ],
+  [
+   "Industrials",
+   -0.28
+  ],
+  [
+   "Health Care",
+   -0.31
+  ],
+  [
+   "Consumer Discr.",
+   -0.42
+  ],
+  [
+   "Consumer Staples",
+   -0.55
+  ],
+  [
+   "Materials",
+   -1.03
+  ],
+  [
+   "Utilities",
+   -1.04
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Media and tech up, utilities lag",
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Fed rate decision",
+   "text": "A quarter-point rate rise is widely expected, at 2pm New York time.",
+   "source": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08"
+  },
+  {
+   "when": "Wed",
+   "title": "Broadcom and Adobe results",
+   "text": "A big AI chipmaker and a big software name report after the close.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+  }
+ ],
+ "question": "Will Wednesday's Fed decision keep the bounce going?"
+}

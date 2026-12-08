@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons verified against sources dated 8 Dec (AT&T CEO broadband comment; Stifel Buy initiation + Nasdaq London conference; FTNT rebound + Mizuho/Wedbush target raises, which kept Underperform/Neutral ratings, so the wording is accurate but generous; AZO $37.51 vs $35.24; JKHY CEO cost comments per Baird; ALB permanent Kemerton closure, $2.3-2.6bn charges). Wrap-up confirms software/cable-led rebound with weaker chips. Fed hike expected Wed 2pm ET is corroborated by two sources. AVGO/ADBE report Wed after the close. Slides are clean, and the chart title matches the data."
+}
