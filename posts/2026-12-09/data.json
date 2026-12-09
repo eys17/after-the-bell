@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-09",
+ "generated_utc": "2026-12-09T22:04:53+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7258.07,
+   "chg": 0.01
+  },
+  "Nasdaq": {
+   "close": 24063.38,
+   "chg": 0.16
+  },
+  "Dow": {
+   "close": 50735.17,
+   "chg": -0.01
+  }
+ },
+ "breadth_up": 242,
+ "breadth_down": 260,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 739.08,
+   "chg": 11.11,
+   "sub_industry_peers": {
+    "MRVL": 4.83,
+    "AMD": 4.51,
+    "MPWR": 4.5,
+    "INTC": 3.97
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 457.33,
+   "chg": 8.94,
+   "sub_industry_peers": {
+    "OKTA": -6.67,
+    "ADBE": -5.66,
+    "CRM": -4.7,
+    "WDAY": -2.36
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "sub_industry": "Financial Exchanges & Data",
+   "close": 107.39,
+   "chg": 8.84,
+   "sub_industry_peers": {
+    "FDS": -2.23,
+    "ICE": 1.65,
+    "CBOE": -1.27,
+    "MCO": -1.01
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 208.56,
+   "chg": -6.67,
+   "sub_industry_peers": {
+    "SNPS": 8.94,
+    "ADBE": -5.66,
+    "CRM": -4.7,
+    "WDAY": -2.36
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "sector": "Financials",
+   "sub_industry": "Asset Management & Custody Banks",
+   "close": 158.29,
+   "chg": -6.49,
+   "sub_industry_peers": {
+    "BNY": -3.16,
+    "STT": -2.66,
+    "ARES": 1.1,
+    "BX": -1.08
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 208.1,
+   "chg": -5.66,
+   "sub_industry_peers": {
+    "SNPS": 8.94,
+    "OKTA": -6.67,
+    "CRM": -4.7,
+    "WDAY": -2.36
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   0.91
+  ],
+  [
+   "Materials",
+   0.76
+  ],
+  [
+   "Industrials",
+   0.59
+  ],
+  [
+   "Consumer Discretionary",
+   0.58
+  ],
+  [
+   "Energy",
+   0.35
+  ],
+  [
+   "Communication Services",
+   -0.1
+  ],
+  [
+   "Real Estate",
+   -0.21
+  ],
+  [
+   "Utilities",
+   -0.4
+  ],
+  [
+   "Health Care",
+   -0.48
+  ],
+  [
+   "Financials",
+   -0.53
+  ],
+  [
+   "Consumer Staples",
+   -0.9
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

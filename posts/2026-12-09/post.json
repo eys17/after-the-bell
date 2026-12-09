@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-09",
+ "date_label": "Wed 9 Dec 2026",
+ "headline": "Fed raises rates, chips shrug it off",
+ "headline_em": "chips",
+ "context": "The Fed raised rates and pointed to two more rises in 2027. Stocks dipped, then recovered to end flat as chipmakers rallied.",
+ "spx_close": 7258.07,
+ "spx_chg": 0.01,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 24063.38,
+   "chg": 0.16
+  },
+  "Dow": {
+   "close": 50735.17,
+   "chg": -0.01
+  }
+ },
+ "breadth_up": 242,
+ "breadth_down": 260,
+ "winners": [
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "chg": 11.11,
+   "why": "A two-year limit on buybacks, tied to US chip-factory grants, ended. It can now buy back up to $35bn of shares."
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "chg": 8.94,
+   "why": "Profit beat forecasts ($4.42 a share vs $4.12 expected) and its 2027 outlook topped estimates."
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "chg": 8.84,
+   "why": "Bitcoin climbed back to around $50,000, lifting crypto stocks. Jefferies also upgraded Coinbase."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "chg": -6.67,
+   "why": "No company news. Software stocks fell as a group: Adobe, Salesforce and Workday dropped too."
+  },
+  {
+   "ticker": "NTRS",
+   "name": "Northern Trust",
+   "chg": -6.49,
+   "why": "Its bosses cut this year's revenue growth forecast to 5-6%, from 6-7%, at an investor conference. Rivals BNY and State Street fell too."
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "chg": -5.66,
+   "why": "No company news before its results, due after the close. Software peers Salesforce, Okta and Workday fell too."
+  }
+ ],
+ "sectors": [
+  [
+   "Tech",
+   0.91
+  ],
+  [
+   "Materials",
+   0.76
+  ],
+  [
+   "Industrials",
+   0.59
+  ],
+  [
+   "Consumer Discr.",
+   0.58
+  ],
+  [
+   "Energy",
+   0.35
+  ],
+  [
+   "Communication",
+   -0.1
+  ],
+  [
+   "Real Estate",
+   -0.21
+  ],
+  [
+   "Utilities",
+   -0.4
+  ],
+  [
+   "Health Care",
+   -0.48
+  ],
+  [
+   "Financials",
+   -0.53
+  ],
+  [
+   "Consumer Staples",
+   -0.9
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech led, staples and financials fell",
+ "watch": [
+  {
+   "when": "Thu",
+   "title": "November inflation (CPI)",
+   "text": "Out at 8:30am New York time, the day after the Fed's rate rise.",
+   "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
+  },
+  {
+   "when": "Mon",
+   "title": "Oracle results",
+   "text": "A test of demand for AI cloud computing after a weak spell for software.",
+   "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+  }
+ ],
+ "question": "Will Thursday's inflation figures back up the Fed's rate rise?"
+}

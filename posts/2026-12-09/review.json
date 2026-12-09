@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "Verified: MU CHIPS-Act buyback ban expired, up to $35.2bn (Fool); SNPS $4.42 vs $4.12 + FY27 guide above consensus (Unusual Whales); COIN Jefferies upgrade + BTC reclaimed ~$50k (GuruFocus, Yahoo live); NTRS cut 2026 revenue growth guide to 5-6% from 6-7% at Goldman conf 9 Dec (Finexus); ADBE reports 9 Dec after close; Fed +25bp, dots show 2+ hikes in 2027, indices dipped ~0.9% then closed flat, SOXX +3% (Yahoo); CPI Thu 10 Dec 8:30am ET (TradingKey); Oracle Mon 14 Dec (StockTitan). No Okta-specific news found for 9 Dec (its earnings sell-off was 2 Dec). Minor, not blocking: Adobe was named a launch partner for a Google image model on 9 Dec, not a price driver; '5-6%' wraps across lines on slide 3 but is readable."
+}

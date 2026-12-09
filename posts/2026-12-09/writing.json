@@ -1,0 +1,61 @@
+{
+  "headline": "Fed raises rates, chips shrug it off",
+  "headline_em": "chips",
+  "context": "The Fed raised rates and pointed to two more rises in 2027. Stocks dipped, then recovered to end flat as chipmakers rallied.",
+  "chart_title": "Tech led, staples and financials fell",
+  "why": {
+    "MU": {
+      "text": "A two-year limit on buybacks, tied to US chip-factory grants, ended. It can now buy back up to $35bn of shares.",
+      "sources": [
+        "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/",
+        "https://www.tipranks.com/news/the-fly/micron-shares-rise-as-buyback-restrictions-expire-thefly-news",
+        "https://coinpaper.com/40141/micron-stock-jumps-11-as-35-billion-share-buyback-authorization-takes-effect"
+      ]
+    },
+    "SNPS": {
+      "text": "Profit beat forecasts ($4.42 a share vs $4.12 expected) and its 2027 outlook topped estimates.",
+      "sources": [
+        "https://unusualwhales.com/news/synopsys-stock-jumps-earnings-fiscal-2027-outlook-2026-12-09",
+        "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"
+      ]
+    },
+    "COIN": {
+      "text": "Bitcoin climbed back to around $50,000, lifting crypto stocks. Jefferies also upgraded Coinbase.",
+      "sources": [
+        "https://www.gurufocus.com/news/9248099/coinbase-coin-jumps-11-after-jefferies-and-monness-upgrades",
+        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+      ]
+    },
+    "OKTA": {
+      "text": "No company news. Software stocks fell as a group: Adobe, Salesforce and Workday dropped too.",
+      "sources": []
+    },
+    "NTRS": {
+      "text": "Its bosses cut this year's revenue growth forecast to 5-6%, from 6-7%, at an investor conference. Rivals BNY and State Street fell too.",
+      "sources": [
+        "https://api.finexus.net/api/news/earnings/135585/html"
+      ]
+    },
+    "ADBE": {
+      "text": "No company news before its results, due after the close. Software peers Salesforce, Okta and Workday fell too.",
+      "sources": [
+        "https://longbridge.com/en/news/308189886"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Thu",
+      "title": "November inflation (CPI)",
+      "text": "Out at 8:30am New York time, the day after the Fed's rate rise.",
+      "source": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
+    },
+    {
+      "when": "Mon",
+      "title": "Oracle results",
+      "text": "A test of demand for AI cloud computing after a weak spell for software.",
+      "source": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    }
+  ],
+  "question": "Will Thursday's inflation figures back up the Fed's rate rise?"
+}
