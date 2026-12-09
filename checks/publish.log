@@ -17,3 +17,4 @@ Instagram API error on 17841431844809619/media_publish: 403 {"error":{"message":
 2026-12-06 Instagram reported an error but the post is live - marked PUBLISHED
 2026-12-07 Instagram reported an error but the post is live - marked PUBLISHED
 2026-12-08 Instagram reported an error but the post is live - marked PUBLISHED
+Instagram API error on 17841431844809619/media: 400 {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AdPjXyH6O6AgLlfnA4iBoda"}}
