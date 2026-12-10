@@ -1,0 +1,43 @@
+{
+  "headline": "AI building fears sink stocks",
+  "headline_em": "AI",
+  "context": "Nscale paused a big AI data-centre build while it seeks funding, a day after the Fed signalled more rate rises. Just 29 S&P 500 stocks rose.",
+  "chart_title": "Every sector fell, tech the most",
+  "why": {
+    "SKYD": {
+      "text": "Signed an exclusive deal with James Cameron, who will direct two big cinema films for it. Film peers Disney and TKO slipped.",
+      "sources": [
+        "https://www.tipranks.com/news/skydance-stock-nyseskyd-jumps-nearly-8-as-integrated-medias-ceo-has-a-big-idea-for-it",
+        "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+      ]
+    },
+    "CPRT": {
+      "text": "No company news. A rare riser on a day most of the market fell. Fellow support-services firm Cintas dropped.",
+      "sources": []
+    },
+    "AZO": {
+      "text": "No company news. It bounced after falling on Tuesday after its results. Rivals O'Reilly and Carvana slipped.",
+      "sources": ["https://unusualwhales.com/news/autozone-stock-falls-after-fiscal-first-quarter-results-2026-12-08"]
+    },
+    "CIEN": {
+      "text": "Profit missed forecasts ($1.89 a share vs $2.08 expected) after an inventory charge, though sales beat. AI network stocks fell too.",
+      "sources": [
+        "https://ca.investing.com/news/earnings/ciena-stock-drops-after-q4-earnings-miss-estimates-5006779",
+        "https://www.sec.gov/Archives/edgar/data/0000936395/000162828026078279/ex9912026q4earningspressre.htm"
+      ]
+    },
+    "URI": {
+      "text": "No company news. Fellow equipment suppliers Ferguson and Fastenal fell too, as industrial stocks sold off.",
+      "sources": []
+    },
+    "AMAT": {
+      "text": "Chip-equipment makers fell with the wider AI sell-off. Lam Research, KLA and Teradyne also dropped sharply.",
+      "sources": ["https://247wallst.com/investing/2026/12/10/applied-materials-tumbles-8-as-a-broad-tech-selloff-deepens-leaving-the-chip-equipment-maker-down-19-in-a-month/"]
+    }
+  },
+  "watch": [
+    {"when": "Mon", "title": "Oracle results", "text": "After the close. A test of AI cloud demand after Nscale's funding pause.", "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"},
+    {"when": "Thu", "title": "Micron results", "text": "After the close. Memory-chip demand is a key gauge of AI spending.", "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"}
+  ],
+  "question": "Is the AI building boom starting to run short of money?"
+}

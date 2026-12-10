@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-10",
+ "generated_utc": "2026-12-10T22:04:48+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7046.57,
+   "chg": -2.91
+  },
+  "Nasdaq": {
+   "close": 23334.34,
+   "chg": -3.03
+  },
+  "Dow": {
+   "close": 49148.59,
+   "chg": -3.13
+  }
+ },
+ "breadth_up": 29,
+ "breadth_down": 474,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment",
+   "close": 6.93,
+   "chg": 7.44,
+   "sub_industry_peers": {
+    "TKO": -2.31,
+    "DIS": -0.57,
+    "LYV": -0.09,
+    "NFLX": 0.08
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services",
+   "close": 31.95,
+   "chg": 4.48,
+   "sub_industry_peers": {
+    "CTAS": -1.66,
+    "LDOS": 0.64
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Retail",
+   "close": 3162.05,
+   "chg": 2.65,
+   "sub_industry_peers": {
+    "CVNA": -2.2,
+    "ORLY": -0.21
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "close": 233.57,
+   "chg": -11.61,
+   "sub_industry_peers": {
+    "LITE": -5.15,
+    "CSCO": -3.72,
+    "ANET": -3.55,
+    "FFIV": -3.5
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals",
+   "sector": "Industrials",
+   "sub_industry": "Trading Companies & Distributors",
+   "close": 1048.82,
+   "chg": -10.24,
+   "sub_industry_peers": {
+    "FERG": -5.95,
+    "FAST": -3.27
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "close": 296.9,
+   "chg": -8.92,
+   "sub_industry_peers": {
+    "TER": -7.53,
+    "LRCX": -7.22,
+    "Q": -6.91,
+    "KLAC": -5.12
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Consumer Staples",
+   -1.27
+  ],
+  [
+   "Energy",
+   -1.46
+  ],
+  [
+   "Real Estate",
+   -1.47
+  ],
+  [
+   "Communication Services",
+   -1.6
+  ],
+  [
+   "Utilities",
+   -1.79
+  ],
+  [
+   "Health Care",
+   -2.29
+  ],
+  [
+   "Consumer Discretionary",
+   -2.53
+  ],
+  [
+   "Financials",
+   -3.13
+  ],
+  [
+   "Industrials",
+   -3.72
+  ],
+  [
+   "Materials",
+   -3.82
+  ],
+  [
+   "Information Technology",
+   -4.33
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

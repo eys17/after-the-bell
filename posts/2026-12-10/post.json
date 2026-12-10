@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-10",
+ "date_label": "Thu 10 Dec 2026",
+ "headline": "AI building fears sink stocks",
+ "headline_em": "AI",
+ "context": "Nscale paused a big AI data-centre build while it seeks funding, a day after the Fed signalled more rate rises. Just 29 S&P 500 stocks rose.",
+ "spx_close": 7046.57,
+ "spx_chg": -2.91,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 23334.34,
+   "chg": -3.03
+  },
+  "Dow": {
+   "close": 49148.59,
+   "chg": -3.13
+  }
+ },
+ "breadth_up": 29,
+ "breadth_down": 474,
+ "winners": [
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "chg": 7.44,
+   "why": "Signed an exclusive deal with James Cameron, who will direct two big cinema films for it. Film peers Disney and TKO slipped."
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "chg": 4.48,
+   "why": "No company news. A rare riser on a day most of the market fell. Fellow support-services firm Cintas dropped."
+  },
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "chg": 2.65,
+   "why": "No company news. It bounced after falling on Tuesday after its results. Rivals O'Reilly and Carvana slipped."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "chg": -11.61,
+   "why": "Profit missed forecasts ($1.89 a share vs $2.08 expected) after an inventory charge, though sales beat. AI network stocks fell too."
+  },
+  {
+   "ticker": "URI",
+   "name": "United Rentals",
+   "chg": -10.24,
+   "why": "No company news. Fellow equipment suppliers Ferguson and Fastenal fell too, as industrial stocks sold off."
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "chg": -8.92,
+   "why": "Chip-equipment makers fell with the wider AI sell-off. Lam Research, KLA and Teradyne also dropped sharply."
+  }
+ ],
+ "sectors": [
+  [
+   "Consumer Staples",
+   -1.27
+  ],
+  [
+   "Energy",
+   -1.46
+  ],
+  [
+   "Real Estate",
+   -1.47
+  ],
+  [
+   "Communication",
+   -1.6
+  ],
+  [
+   "Utilities",
+   -1.79
+  ],
+  [
+   "Health Care",
+   -2.29
+  ],
+  [
+   "Consumer Discr.",
+   -2.53
+  ],
+  [
+   "Financials",
+   -3.13
+  ],
+  [
+   "Industrials",
+   -3.72
+  ],
+  [
+   "Materials",
+   -3.82
+  ],
+  [
+   "Tech",
+   -4.33
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Every sector fell, tech the most",
+ "watch": [
+  {
+   "when": "Mon",
+   "title": "Oracle results",
+   "text": "After the close. A test of AI cloud demand after Nscale's funding pause.",
+   "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+  },
+  {
+   "when": "Thu",
+   "title": "Micron results",
+   "text": "After the close. Memory-chip demand is a key gauge of AI spending.",
+   "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+  }
+ ],
+ "question": "Is the AI building boom starting to run short of money?"
+}
