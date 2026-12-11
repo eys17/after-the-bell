@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons verified against Dec 11 sources (Yahoo, Fool, Tickeron, GuruFocus, Fast Company, Unusual Whales); oil four-month low on Iran-war hopes and chip rebound after Thursday's sell-off confirmed; Oracle Mon 12/14 and Micron/Nike Thu 12/17 after close confirmed; slides clean."
+}

@@ -1,0 +1,63 @@
+{
+  "headline": "Oil sinks, airlines and chips fly",
+  "headline_em": "Oil",
+  "context": "Oil fell to a four-month low on hopes the Iran war is winding down, sinking energy stocks. Chip stocks bounced back after Thursday's sell-off.",
+  "chart_title": "Tech led, energy sank the most",
+  "why": {
+    "UAL": {
+      "text": "Airlines rallied as oil prices slumped, which means cheaper jet fuel. Delta and Southwest also rose sharply.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html",
+        "https://stockanalysis.com/news/airlines-rally-energy-stocks-fall-oil-four-month-low/"
+      ]
+    },
+    "AVGO": {
+      "text": "Led a chip rebound as investors took another look at this week's strong results and its higher AI sales forecast.",
+      "sources": [
+        "https://fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again",
+        "https://unusualwhales.com/news/why-is-broadcom-stock-up-ai-chip-sales-guidance-2026-12-10"
+      ]
+    },
+    "COHR": {
+      "text": "No company news. Optical and chip stocks rose together after Thursday's sell-off. Peers Amphenol and Corning gained less.",
+      "sources": [
+        "https://tickeron.com/blogs/why-is-coherent-corp-cohr-stock-up-4-98-today-61077/"
+      ]
+    },
+    "DELL": {
+      "text": "Reports said Nvidia will keep ownership of AI systems for some cloud customers, not sell them via server makers.",
+      "sources": [
+        "https://www.gurufocus.com/news/9252895/dell-dell-stock-falls-as-nvidia-keeps-integrated-ai-systems-inhouse",
+        "https://finance.yahoo.com/technology/ai/articles/dell-shares-fall-5-nvidia-134415205.html"
+      ]
+    },
+    "PFG": {
+      "text": "Customers locked out of retirement accounts for nine days after suspicious activity. No fix date yet.",
+      "sources": [
+        "https://unusualwhales.com/news/principal-financial-stock-falls-retirement-account-outage-2026-12-11",
+        "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on"
+      ]
+    },
+    "APA": {
+      "text": "Oil producers fell as crude prices slid. Diamondback, EOG and ConocoPhillips dropped too.",
+      "sources": [
+        "https://unusualwhales.com/news/stock-market-close-oil-slide-energy-gamestop-2026-12-11"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Mon",
+      "title": "Oracle results",
+      "text": "After the close. A test of AI cloud demand after this week's tech swings.",
+      "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+    },
+    {
+      "when": "Thu",
+      "title": "Micron and Nike results",
+      "text": "After the close. Memory-chip demand and shoppers' appetite in one evening.",
+      "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+    }
+  ],
+  "question": "Will cheaper oil change your holiday travel plans?"
+}

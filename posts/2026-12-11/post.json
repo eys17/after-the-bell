@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-11",
+ "date_label": "Fri 11 Dec 2026",
+ "headline": "Oil sinks, airlines and chips fly",
+ "headline_em": "Oil",
+ "context": "Oil fell to a four-month low on hopes the Iran war is winding down, sinking energy stocks. Chip stocks bounced back after Thursday's sell-off.",
+ "spx_close": 7066.17,
+ "spx_chg": 0.28,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 23587.96,
+   "chg": 1.09
+  },
+  "Dow": {
+   "close": 48993.88,
+   "chg": -0.31
+  }
+ },
+ "breadth_up": 242,
+ "breadth_down": 259,
+ "winners": [
+  {
+   "ticker": "UAL",
+   "name": "United Airlines Holdings",
+   "chg": 10.81,
+   "why": "Airlines rallied as oil prices slumped, which means cheaper jet fuel. Delta and Southwest also rose sharply."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "chg": 8.72,
+   "why": "Led a chip rebound as investors took another look at this week's strong results and its higher AI sales forecast."
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "chg": 6.96,
+   "why": "No company news. Optical and chip stocks rose together after Thursday's sell-off. Peers Amphenol and Corning gained less."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "chg": -8.85,
+   "why": "Reports said Nvidia will keep ownership of AI systems for some cloud customers, not sell them via server makers."
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "chg": -8.63,
+   "why": "Customers locked out of retirement accounts for nine days after suspicious activity. No fix date yet."
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "chg": -8.26,
+   "why": "Oil producers fell as crude prices slid. Diamondback, EOG and ConocoPhillips dropped too."
+  }
+ ],
+ "sectors": [
+  [
+   "Tech",
+   0.84
+  ],
+  [
+   "Consumer Discr.",
+   0.76
+  ],
+  [
+   "Materials",
+   0.64
+  ],
+  [
+   "Industrials",
+   0.47
+  ],
+  [
+   "Real Estate",
+   0.4
+  ],
+  [
+   "Health Care",
+   0.11
+  ],
+  [
+   "Communication",
+   0.11
+  ],
+  [
+   "Consumer Staples",
+   -0.45
+  ],
+  [
+   "Financials",
+   -1.27
+  ],
+  [
+   "Utilities",
+   -2.61
+  ],
+  [
+   "Energy",
+   -5.04
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Tech led, energy sank the most",
+ "watch": [
+  {
+   "when": "Mon",
+   "title": "Oracle results",
+   "text": "After the close. A test of AI cloud demand after this week's tech swings.",
+   "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+  },
+  {
+   "when": "Thu",
+   "title": "Micron and Nike results",
+   "text": "After the close. Memory-chip demand and shoppers' appetite in one evening.",
+   "source": "https://www.atlas-stocks.com/calendar/earnings/next-week"
+  }
+ ],
+ "question": "Will cheaper oil change your holiday travel plans?"
+}

@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-11",
+ "generated_utc": "2026-12-11T22:04:44+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7066.17,
+   "chg": 0.28
+  },
+  "Nasdaq": {
+   "close": 23587.96,
+   "chg": 1.09
+  },
+  "Dow": {
+   "close": 48993.88,
+   "chg": -0.31
+  }
+ },
+ "breadth_up": 242,
+ "breadth_down": 259,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "UAL",
+   "name": "United Airlines Holdings",
+   "sector": "Industrials",
+   "sub_industry": "Passenger Airlines",
+   "close": 113.19,
+   "chg": 10.81,
+   "sub_industry_peers": {
+    "LUV": 6.84,
+    "DAL": 6.76
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 350.8,
+   "chg": 8.72,
+   "sub_industry_peers": {
+    "MU": 6.62,
+    "MPWR": 5.56,
+    "MCHP": 4.02,
+    "SWKS": 3.71
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "close": 255.83,
+   "chg": 6.96,
+   "sub_industry_peers": {
+    "APH": 1.75,
+    "GLW": 0.83
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "close": 300.8,
+   "chg": -8.85,
+   "sub_industry_peers": {
+    "NTAP": -4.99,
+    "HPE": -3.7,
+    "SMCI": -3.53,
+    "P": -3.53
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "sub_industry": "Life & Health Insurance",
+   "close": 89.64,
+   "chg": -8.63,
+   "sub_industry_peers": {
+    "MET": -3.1,
+    "PRU": -2.88,
+    "AFL": -2.29,
+    "GL": -0.32
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "sub_industry": "Oil & Gas Exploration & Production",
+   "close": 39.98,
+   "chg": -8.26,
+   "sub_industry_peers": {
+    "FANG": -5.8,
+    "EOG": -5.36,
+    "COP": -5.05,
+    "DVN": -5.04
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Information Technology",
+   0.84
+  ],
+  [
+   "Consumer Discretionary",
+   0.76
+  ],
+  [
+   "Materials",
+   0.64
+  ],
+  [
+   "Industrials",
+   0.47
+  ],
+  [
+   "Real Estate",
+   0.4
+  ],
+  [
+   "Health Care",
+   0.11
+  ],
+  [
+   "Communication Services",
+   0.11
+  ],
+  [
+   "Consumer Staples",
+   -0.45
+  ],
+  [
+   "Financials",
+   -1.27
+  ],
+  [
+   "Utilities",
+   -2.61
+  ],
+  [
+   "Energy",
+   -5.04
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}
