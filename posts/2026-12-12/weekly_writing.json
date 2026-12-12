@@ -1,0 +1,108 @@
+{
+  "headline": "Fed hike and AI fears sink stocks",
+  "headline_em": "AI fears",
+  "context": "The Fed raised rates and signalled more to come, then a paused AI data-centre build set off a sell-off. Falling oil hit energy stocks hardest.",
+  "fun_fact": {
+    "text": "The Fed cut rates six times in 2024 and 2025. Wednesday's rise was its second since September, taking its key rate to the highest level since October 2025.",
+    "source": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+    "source_name": "StockAnalysis"
+  },
+  "days_title": "Thursday did most of the damage",
+  "day_labels": {
+    "2026-12-07": "Chips and Tesla drag stocks",
+    "2026-12-08": "Cable and software bounce",
+    "2026-12-09": "Fed raises rates, chips shrug",
+    "2026-12-10": "AI building fears sink stocks",
+    "2026-12-11": "Oil sinks, airlines and chips fly"
+  },
+  "numbers_title": "Only 16% of stocks rose",
+  "why": {
+    "CHTR": {
+      "text": "Said its Cox takeover is on track, then AT&T flagged weaker broadband sign-ups. Comcast rose too.",
+      "sources": [
+        "https://www.gurufocus.com/news/9243026/charter-communications-chtr-shares-rebound-6-as-cox-integration-gains-traction",
+        "https://finance.yahoo.com/markets/stocks/articles/charter-soars-13-comcast-7-170511878.html"
+      ]
+    },
+    "APP": {
+      "text": "Jumped on Tuesday after Stifel started covering the stock with a Buy rating.",
+      "sources": [
+        "https://api.finexus.net/api/news/earnings/134981/html",
+        "https://tickeron.com/blogs/why-is-applovin-corporation-app-stock-up-9-56-today-58376/"
+      ]
+    },
+    "CPRT": {
+      "text": "No company news. Rose on all five days of a week when most stocks fell.",
+      "sources": []
+    },
+    "AVGO": {
+      "text": "Strong results on Wednesday and a higher AI chip sales forecast. It rose most on Friday.",
+      "sources": [
+        "https://fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again",
+        "https://unusualwhales.com/news/why-is-broadcom-stock-up-ai-chip-sales-guidance-2026-12-10"
+      ]
+    },
+    "SKYD": {
+      "text": "Signed an exclusive deal with James Cameron, who will direct two big cinema films for it.",
+      "sources": [
+        "https://www.tipranks.com/news/skydance-stock-nyseskyd-jumps-nearly-8-as-integrated-medias-ceo-has-a-big-idea-for-it",
+        "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
+      ]
+    },
+    "BE": {
+      "text": "Fell with power-equipment peers after Nvidia warned AI builders struggle to secure land and power.",
+      "sources": [
+        "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power"
+      ]
+    },
+    "PFG": {
+      "text": "Customers were locked out of retirement accounts after suspicious activity. Life insurers fell too.",
+      "sources": [
+        "https://fastcompany.com/91655460/w_32",
+        "https://www.fastcompany.com/91656836/principal-financial-group-outage-update-stock-sinks-lawsuit-filed-as-401k-disruption-drags-on",
+        "https://www.tikr.com/blog/metlife-sinks-8-brighthouse-down-12-as-life-insurers-sell-off-together"
+      ]
+    },
+    "SNDK": {
+      "text": "Bernstein warned memory prices could peak within a year, then Thursday's AI sell-off hit again.",
+      "sources": [
+        "https://cryptobriefing.com/sandisk-stock-drops-bernstein-memory-call/",
+        "https://www.gurufocus.com/news/9242546/sandisk-sndk-shares-slide-10-as-memory-stocks-sell-off"
+      ]
+    },
+    "DELL": {
+      "text": "Reports said Nvidia will keep some AI systems in-house, not sell them via server makers.",
+      "sources": [
+        "https://www.gurufocus.com/news/9252895/dell-dell-stock-falls-as-nvidia-keeps-integrated-ai-systems-inhouse",
+        "https://finance.yahoo.com/technology/ai/articles/dell-shares-fall-5-nvidia-134415205.html"
+      ]
+    },
+    "TSLA": {
+      "text": "Tesla and SpaceX ended talks to merge on Monday, saying they could not agree on terms.",
+      "sources": [
+        "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Mon",
+      "title": "Oracle results",
+      "text": "A fresh read on AI cloud demand after this week.",
+      "source": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power"
+    },
+    {
+      "when": "Wed",
+      "title": "US retail sales",
+      "text": "A check on how much Americans are spending.",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "when": "Fri",
+      "title": "Triple witching",
+      "text": "Many options contracts expire on the same day.",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    }
+  ],
+  "question": "Will Fed rate rises cool the AI building boom?"
+}

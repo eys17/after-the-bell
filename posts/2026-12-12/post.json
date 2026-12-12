@@ -1,0 +1,176 @@
+{
+ "kind": "weekly",
+ "brand": "After the Bell",
+ "date": "2026-12-12",
+ "date_label": "Sat 12 Dec 2026",
+ "week_label": "7–11 Dec",
+ "headline": "Fed hike and AI fears sink stocks",
+ "headline_em": "AI fears",
+ "context": "The Fed raised rates and signalled more to come, then a paused AI data-centre build set off a sell-off. Falling oil hit energy stocks hardest.",
+ "indices": {
+  "S&P 500": {
+   "close": 7066.17,
+   "chg": -3.16,
+   "ytd": 3.22
+  },
+  "Nasdaq": {
+   "close": 23587.96,
+   "chg": -2.48
+  },
+  "Dow": {
+   "close": 48993.88,
+   "chg": -3.48
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "close": 7222.54,
+   "chg": -1.02,
+   "label": "Chips and Tesla drag stocks"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "close": 7257.08,
+   "chg": 0.48,
+   "label": "Cable and software bounce"
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "close": 7258.07,
+   "chg": 0.01,
+   "label": "Fed raises rates, chips shrug"
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "close": 7046.57,
+   "chg": -2.91,
+   "label": "AI building fears sink stocks"
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "close": 7066.17,
+   "chg": 0.28,
+   "label": "Oil sinks, airlines and chips fly"
+  }
+ ],
+ "base_close": 7296.97,
+ "sessions": 5,
+ "winners": [
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "chg": 16.95,
+   "why": "Said its Cox takeover is on track, then AT&T flagged weaker broadband sign-ups. Comcast rose too."
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "chg": 15.75,
+   "why": "Jumped on Tuesday after Stifel started covering the stock with a Buy rating."
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "chg": 12.83,
+   "why": "No company news. Rose on all five days of a week when most stocks fell."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "chg": 10.6,
+   "why": "Strong results on Wednesday and a higher AI chip sales forecast. It rose most on Friday."
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "chg": 10.14,
+   "why": "Signed an exclusive deal with James Cameron, who will direct two big cinema films for it."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "chg": -18.36,
+   "why": "Fell with power-equipment peers after Nvidia warned AI builders struggle to secure land and power."
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "chg": -18.31,
+   "why": "Customers were locked out of retirement accounts after suspicious activity. Life insurers fell too."
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "chg": -16.46,
+   "why": "Bernstein warned memory prices could peak within a year, then Thursday's AI sell-off hit again."
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "chg": -15.31,
+   "why": "Reports said Nvidia will keep some AI systems in-house, not sell them via server makers."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "chg": -14.97,
+   "why": "Tesla and SpaceX ended talks to merge on Monday, saying they could not agree on terms."
+  }
+ ],
+ "stats": {
+  "pct_up": 16,
+  "spx_up_days": 3,
+  "biggest_day_move": {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "date": "2026-12-10",
+   "day": "Thursday",
+   "chg": -11.61
+  },
+  "best_sector": [
+   "Communication",
+   1.76
+  ],
+  "worst_sector": [
+   "Energy",
+   -6.61
+  ],
+  "spx_ytd": 3.22
+ },
+ "fun_fact": {
+  "text": "The Fed cut rates six times in 2024 and 2025. Wednesday's rise was its second since September, taking its key rate to the highest level since October 2025.",
+  "source": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "source_name": "StockAnalysis"
+ },
+ "days_title": "Thursday did most of the damage",
+ "numbers_title": "Only 16% of stocks rose",
+ "watch": [
+  {
+   "when": "Mon",
+   "title": "Oracle results",
+   "text": "A fresh read on AI cloud demand after this week.",
+   "source": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power"
+  },
+  {
+   "when": "Wed",
+   "title": "US retail sales",
+   "text": "A check on how much Americans are spending.",
+   "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  },
+  {
+   "when": "Fri",
+   "title": "Triple witching",
+   "text": "Many options contracts expire on the same day.",
+   "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  }
+ ],
+ "question": "Will Fed rate rises cool the AI building boom?"
+}

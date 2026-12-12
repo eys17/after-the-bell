@@ -1,0 +1,345 @@
+{
+ "saturday": "2026-12-12",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
+ "sessions": 5,
+ "generated_utc": "2026-12-12T14:05:25+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 7066.17,
+   "chg": -3.16,
+   "ytd": 3.22
+  },
+  "Nasdaq": {
+   "close": 23587.96,
+   "chg": -2.48
+  },
+  "Dow": {
+   "close": 48993.88,
+   "chg": -3.48
+  }
+ },
+ "spx_days": [
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "close": 7222.54,
+   "chg": -1.02
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "close": 7257.08,
+   "chg": 0.48
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "close": 7258.07,
+   "chg": 0.01
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "close": 7046.57,
+   "chg": -2.91
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "close": 7066.17,
+   "chg": 0.28
+  }
+ ],
+ "our_daily_headlines": {
+  "2026-12-07": "Chips and Tesla drag stocks before the Fed",
+  "2026-12-08": "Cable and software lead a pre-Fed bounce",
+  "2026-12-09": "Fed raises rates, chips shrug it off",
+  "2026-12-10": "AI building fears sink stocks",
+  "2026-12-11": "Oil sinks, airlines and chips fly"
+ },
+ "breadth_up": 78,
+ "breadth_down": 425,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "sub_industry": "Cable & Satellite",
+   "close": 175.76,
+   "chg": 16.95,
+   "daily": {
+    "2026-12-07": 6.47,
+    "2026-12-08": 11.48,
+    "2026-12-09": 2.06,
+    "2026-12-10": -4.12,
+    "2026-12-11": 0.69
+   },
+   "sub_industry_peers": {
+    "CMCSA": 7.89
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "APP",
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "sub_industry": "Advertising",
+   "close": 448.53,
+   "chg": 15.75,
+   "daily": {
+    "2026-12-07": 0.4,
+    "2026-12-08": 11.4,
+    "2026-12-09": 0.84,
+    "2026-12-10": 0.31,
+    "2026-12-11": 2.32
+   },
+   "sub_industry_peers": {
+    "OMC": -3.77
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "CPRT",
+   "name": "Copart",
+   "sector": "Industrials",
+   "sub_industry": "Diversified Support Services",
+   "close": 32.02,
+   "chg": 12.83,
+   "daily": {
+    "2026-12-07": 0.81,
+    "2026-12-08": 3.74,
+    "2026-12-09": 3.03,
+    "2026-12-10": 4.48,
+    "2026-12-11": 0.22
+   },
+   "sub_industry_peers": {
+    "LDOS": 0.65,
+    "CTAS": 0.32
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "close": 350.8,
+   "chg": 10.6,
+   "daily": {
+    "2026-12-07": -2.19,
+    "2026-12-08": 0.59,
+    "2026-12-09": 1.39,
+    "2026-12-10": 1.99,
+    "2026-12-11": 8.72
+   },
+   "sub_industry_peers": {
+    "NVDA": -8.13,
+    "AMD": -6.84,
+    "INTC": -6.6,
+    "NXPI": -5.81
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment",
+   "close": 7.06,
+   "chg": 10.14,
+   "daily": {
+    "2026-12-07": 0.47,
+    "2026-12-08": 1.24,
+    "2026-12-09": -1.07,
+    "2026-12-10": 7.44,
+    "2026-12-11": 1.88
+   },
+   "sub_industry_peers": {
+    "NFLX": 6.74,
+    "TKO": 2.97,
+    "LYV": 2.23,
+    "DIS": 1.28
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "close": 175.94,
+   "chg": -18.36,
+   "daily": {
+    "2026-12-07": -9.39,
+    "2026-12-08": -3.34,
+    "2026-12-09": 2.57,
+    "2026-12-10": -6.86,
+    "2026-12-11": -2.42
+   },
+   "sub_industry_peers": {
+    "VRT": -10.05,
+    "EMR": -7.55,
+    "ETN": -6.54,
+    "AME": -5.2
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PFG",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
+   "sub_industry": "Life & Health Insurance",
+   "close": 89.64,
+   "chg": -18.31,
+   "daily": {
+    "2026-12-07": -2.31,
+    "2026-12-08": 1.14,
+    "2026-12-09": -0.87,
+    "2026-12-10": -8.71,
+    "2026-12-11": -8.63
+   },
+   "sub_industry_peers": {
+    "PRU": -11.13,
+    "MET": -10.86,
+    "AFL": -5.54,
+    "GL": -4.57
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "close": 85.59,
+   "chg": -16.46,
+   "daily": {
+    "2026-12-07": -11.35,
+    "2026-12-08": -1.35,
+    "2026-12-09": 4.26,
+    "2026-12-10": -8.55,
+    "2026-12-11": 0.19
+   },
+   "sub_industry_peers": {
+    "DELL": -15.31,
+    "SMCI": -12.03,
+    "HPQ": -8.97,
+    "HPE": -8.5
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "close": 300.8,
+   "chg": -15.31,
+   "daily": {
+    "2026-12-07": -5.92,
+    "2026-12-08": 2.35,
+    "2026-12-09": 3.51,
+    "2026-12-10": -6.79,
+    "2026-12-11": -8.85
+   },
+   "sub_industry_peers": {
+    "SNDK": -16.46,
+    "SMCI": -12.03,
+    "HPQ": -8.97,
+    "HPE": -8.5
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automobile Manufacturers",
+   "close": 349.17,
+   "chg": -14.97,
+   "daily": {
+    "2026-12-07": -10.36,
+    "2026-12-08": -0.93,
+    "2026-12-09": -4.3,
+    "2026-12-10": -0.33,
+    "2026-12-11": 0.37
+   },
+   "sub_industry_peers": {
+    "F": -2.59,
+    "GM": -0.31
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Communication Services",
+   1.76
+  ],
+  [
+   "Consumer Discretionary",
+   -2.27
+  ],
+  [
+   "Real Estate",
+   -2.42
+  ],
+  [
+   "Health Care",
+   -3.46
+  ],
+  [
+   "Consumer Staples",
+   -3.8
+  ],
+  [
+   "Industrials",
+   -4.06
+  ],
+  [
+   "Information Technology",
+   -4.22
+  ],
+  [
+   "Financials",
+   -4.99
+  ],
+  [
+   "Materials",
+   -5.53
+  ],
+  [
+   "Utilities",
+   -5.57
+  ],
+  [
+   "Energy",
+   -6.61
+  ]
+ ],
+ "stats": {
+  "pct_up": 16,
+  "spx_up_days": 3,
+  "biggest_day_move": {
+   "ticker": "CIEN",
+   "name": "Ciena",
+   "date": "2026-12-10",
+   "day": "Thursday",
+   "chg": -11.61
+  },
+  "best_sector": [
+   "Communication Services",
+   1.76
+  ],
+  "worst_sector": [
+   "Energy",
+   -6.61
+  ],
+  "spx_ytd": 3.22
+ },
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

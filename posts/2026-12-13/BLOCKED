@@ -1,0 +1,14 @@
+BLOCKED 2026-12-12 (weekend run): Sunday deep dive not made. Data problem, not a writing problem.
+
+Reason: pipeline/deepdive_data.py exits 1 with "no income statement for <TICKER>" for every company tried.
+Yahoo Finance (yfinance 1.8.0) no longer returns a "Total Revenue" row in income_stmt; it returns
+"Operating Revenue" instead. Confirmed for TSLA, AVGO and ORCL (ORCL worked for the 6 Dec deep dive).
+row(inc, "Total Revenue") returns None, so the script stops.
+
+Planned company: Tesla (TSLA), the week's big loser after SpaceX merger talks ended. Fallback tried: Broadcom (AVGO).
+Neither had been a deep dive in the last 12 weeks (recent ones: NVDA, MDT, ORCL).
+
+Fix needed (human): in pipeline/deepdive_data.py, also accept "Operating Revenue", e.g.
+  rev = row(inc, "Total Revenue", "Operating Revenue")  and the same for qrev (quarterly).
+Check the revenue figures against a company filing before trusting the fallback.
+Not patched by the unattended run, by design.
