@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons match their sources dated Dec 14: Cardinale bought shares Dec 10, DDOG had no company news, PG&E rose with utilities, the TTWO report is flagged as unconfirmed, BMY's LIBREXIA stroke trial missed vs placebo, and Jefferies cut EXPE from Buy to Hold. The wrap backs the tech/communication-led selloff after an AI rout, and the S&P was up 0.7% early. PPI is Tue Dec 15, Micron reports Thu Dec 17 after the close, and the Fed hiked Dec 9. The slides are clean."
+}

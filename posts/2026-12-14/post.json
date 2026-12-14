@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-14",
+ "date_label": "Mon 14 Dec 2026",
+ "headline": "Tech drags stocks as AI worries linger",
+ "headline_em": "Tech",
+ "context": "Stocks gave up early gains as tech, communication and bank shares sold off after a bruising week for AI stocks. Utilities held up.",
+ "spx_close": 6984.58,
+ "spx_chg": -1.15,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 23308.75,
+   "chg": -1.18
+  },
+  "Dow": {
+   "close": 48499.55,
+   "chg": -1.01
+  }
+ },
+ "breadth_up": 142,
+ "breadth_down": 359,
+ "winners": [
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "chg": 9.63,
+   "why": "Reports tied the jump to director Gerald Cardinale buying shares last week. Movie peer Netflix fell."
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "chg": 6.44,
+   "why": "No company news. Software stocks bounced after recent falls. Peers Synopsys and Cadence rose too."
+  },
+  {
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "chg": 6.18,
+   "why": "No company news. Utilities were the day's top sector. Peers Xcel Energy and Sempra rose less."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "chg": -9.4,
+   "why": "Fell on an unconfirmed report that GTA VI's online mode may not arrive until summer 2027 or later."
+  },
+  {
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "chg": -8.4,
+   "why": "Its blood thinner milvexian did not beat a placebo at preventing repeat strokes in a big late-stage trial."
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group",
+   "chg": -6.02,
+   "why": "Jefferies cut its rating to Hold from Buy. Travel stocks slid too, with cruise lines and Booking lower."
+  }
+ ],
+ "sectors": [
+  [
+   "Utilities",
+   0.41
+  ],
+  [
+   "Real Estate",
+   0.1
+  ],
+  [
+   "Health Care",
+   -0.55
+  ],
+  [
+   "Consumer Staples",
+   -0.58
+  ],
+  [
+   "Communication",
+   -0.68
+  ],
+  [
+   "Energy",
+   -0.93
+  ],
+  [
+   "Industrials",
+   -0.95
+  ],
+  [
+   "Materials",
+   -1.03
+  ],
+  [
+   "Consumer Discr.",
+   -1.12
+  ],
+  [
+   "Financials",
+   -1.26
+  ],
+  [
+   "Tech",
+   -1.26
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "Only utilities and property rose",
+ "watch": [
+  {
+   "when": "Tue",
+   "title": "Producer prices",
+   "text": "November wholesale inflation, a week after the Fed raised rates.",
+   "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+  },
+  {
+   "when": "Thu",
+   "title": "Micron results",
+   "text": "After the close. A fresh read on AI chip demand after a rough run for AI stocks.",
+   "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+  }
+ ],
+ "question": "Is the AI stock slump nearly over, or just getting started?"
+}

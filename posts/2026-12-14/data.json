@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-14",
+ "generated_utc": "2026-12-14T22:04:48+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 6984.58,
+   "chg": -1.15
+  },
+  "Nasdaq": {
+   "close": 23308.75,
+   "chg": -1.18
+  },
+  "Dow": {
+   "close": 48499.55,
+   "chg": -1.01
+  }
+ },
+ "breadth_up": 142,
+ "breadth_down": 359,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "SKYD",
+   "name": "Skydance",
+   "sector": "Communication Services",
+   "sub_industry": "Movies & Entertainment",
+   "close": 7.74,
+   "chg": 9.63,
+   "sub_industry_peers": {
+    "NFLX": -4.01,
+    "TKO": 2.06,
+    "LYV": -1.18,
+    "DIS": 0.39
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 176.0,
+   "chg": 6.44,
+   "sub_industry_peers": {
+    "SNPS": 4.26,
+    "PLTR": -2.19,
+    "FICO": 1.91,
+    "CDNS": 1.81
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "PCG",
+   "name": "PG&E Corporation",
+   "sector": "Utilities",
+   "sub_industry": "Multi-Utilities",
+   "close": 14.43,
+   "chg": 6.18,
+   "sub_industry_peers": {
+    "XEL": 1.95,
+    "SRE": 1.77,
+    "DTE": 1.2,
+    "CMS": 0.69
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "sector": "Communication Services",
+   "sub_industry": "Interactive Home Entertainment",
+   "close": 210.15,
+   "chg": -9.4,
+   "sub_industry_peers": {},
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "BMY",
+   "name": "Bristol Myers Squibb",
+   "sector": "Health Care",
+   "sub_industry": "Pharmaceuticals",
+   "close": 54.87,
+   "chg": -8.4,
+   "sub_industry_peers": {
+    "VTRS": 2.14,
+    "ZTS": -1.28,
+    "LLY": -0.84,
+    "PFE": 0.5
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "EXPE",
+   "name": "Expedia Group",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Hotels, Resorts & Cruise Lines",
+   "close": 240.74,
+   "chg": -6.02,
+   "sub_industry_peers": {
+    "NCLH": -4.71,
+    "RCL": -4.51,
+    "CCL": -3.53,
+    "BKNG": -2.62
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Utilities",
+   0.41
+  ],
+  [
+   "Real Estate",
+   0.1
+  ],
+  [
+   "Health Care",
+   -0.55
+  ],
+  [
+   "Consumer Staples",
+   -0.58
+  ],
+  [
+   "Communication Services",
+   -0.68
+  ],
+  [
+   "Energy",
+   -0.93
+  ],
+  [
+   "Industrials",
+   -0.95
+  ],
+  [
+   "Materials",
+   -1.03
+  ],
+  [
+   "Consumer Discretionary",
+   -1.12
+  ],
+  [
+   "Financials",
+   -1.26
+  ],
+  [
+   "Information Technology",
+   -1.26
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

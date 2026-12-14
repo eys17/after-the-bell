@@ -1,0 +1,62 @@
+{
+  "headline": "Tech drags stocks as AI worries linger",
+  "headline_em": "Tech",
+  "context": "Stocks gave up early gains as tech, communication and bank shares sold off after a bruising week for AI stocks. Utilities held up.",
+  "chart_title": "Only utilities and property rose",
+  "why": {
+    "SKYD": {
+      "text": "Reports tied the jump to director Gerald Cardinale buying shares last week. Movie peer Netflix fell.",
+      "sources": [
+        "https://www.gurufocus.com/news/9255087/skydance-skyd-stock-jumps-10-as-director-cardinale-buys-shares"
+      ]
+    },
+    "DDOG": {
+      "text": "No company news. Software stocks bounced after recent falls. Peers Synopsys and Cadence rose too.",
+      "sources": [
+        "https://www.gurufocus.com/news/9255028/why-datadog-ddog-stock-jumps-90-today-alongside-software-peers",
+        "https://www.gurufocus.com/news/9255089/datadog-ddog-stock-jumps-10-as-software-rebound-ends-threeday-slide"
+      ]
+    },
+    "PCG": {
+      "text": "No company news. Utilities were the day's top sector. Peers Xcel Energy and Sempra rose less.",
+      "sources": [
+        "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14"
+      ]
+    },
+    "TTWO": {
+      "text": "Fell on an unconfirmed report that GTA VI's online mode may not arrive until summer 2027 or later.",
+      "sources": [
+        "https://unusualwhales.com/news/take-two-stock-falls-gta-vi-online-timing-report-2026-12-14"
+      ]
+    },
+    "BMY": {
+      "text": "Its blood thinner milvexian did not beat a placebo at preventing repeat strokes in a big late-stage trial.",
+      "sources": [
+        "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html",
+        "https://www.investing.com/news/stock-market-news/bristol-myers-squibb-sinks-8-after-phase-3-stroke-drug-trial-failure-5085087"
+      ]
+    },
+    "EXPE": {
+      "text": "Jefferies cut its rating to Hold from Buy. Travel stocks slid too, with cruise lines and Booking lower.",
+      "sources": [
+        "https://www.marketbeat.com/instant-alerts/price-expedia-group-nasdaq-expe-shares-down-51-after-analyst-downgrade-2026-12-14/",
+        "https://api.finexus.net/api/news/earnings/137029/html"
+      ]
+    }
+  },
+  "watch": [
+    {
+      "when": "Tue",
+      "title": "Producer prices",
+      "text": "November wholesale inflation, a week after the Fed raised rates.",
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+    },
+    {
+      "when": "Thu",
+      "title": "Micron results",
+      "text": "After the close. A fresh read on AI chip demand after a rough run for AI stocks.",
+      "source": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+    }
+  ],
+  "question": "Is the AI stock slump nearly over, or just getting started?"
+}
