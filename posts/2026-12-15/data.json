@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-15",
+ "generated_utc": "2026-12-15T22:04:39+00:00",
+ "indices": {
+  "S&P 500": {
+   "close": 6893.46,
+   "chg": -1.3
+  },
+  "Nasdaq": {
+   "close": 23106.43,
+   "chg": -0.87
+  },
+  "Dow": {
+   "close": 47713.51,
+   "chg": -1.62
+  }
+ },
+ "breadth_up": 77,
+ "breadth_down": 426,
+ "n": 503,
+ "winners": [
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 108.32,
+   "chg": 9.86,
+   "sub_industry_peers": {
+    "DDOG": 6.27,
+    "OKTA": 5.2,
+    "ADSK": -3.95,
+    "ADBE": -3.32
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 187.03,
+   "chg": 6.27,
+   "sub_industry_peers": {
+    "ORCL": 9.86,
+    "OKTA": 5.2,
+    "ADSK": -3.95,
+    "ADBE": -3.32
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "close": 206.54,
+   "chg": 5.2,
+   "sub_industry_peers": {
+    "ORCL": 9.86,
+    "DDOG": 6.27,
+    "ADSK": -3.95,
+    "ADBE": -3.32
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Automotive Retail",
+   "close": 2954.18,
+   "chg": -5.7,
+   "sub_industry_peers": {
+    "ORLY": -4.6,
+    "CVNA": -2.38
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "sector": "Financials",
+   "sub_industry": "Transaction & Payment Processing Services",
+   "close": 145.03,
+   "chg": -5.36,
+   "sub_industry_peers": {
+    "FISV": -3.36,
+    "V": -2.71,
+    "MA": -2.55,
+    "PYPL": -2.46
+   },
+   "yahoo_headlines": []
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
+   "sub_industry": "Other Specialty Retail",
+   "close": 599.2,
+   "chg": -5.12,
+   "sub_industry_peers": {
+    "TSCO": -2.67
+   },
+   "yahoo_headlines": []
+  }
+ ],
+ "sectors": [
+  [
+   "Real Estate",
+   -0.72
+  ],
+  [
+   "Information Technology",
+   -0.88
+  ],
+  [
+   "Communication Services",
+   -0.88
+  ],
+  [
+   "Utilities",
+   -0.97
+  ],
+  [
+   "Health Care",
+   -1.16
+  ],
+  [
+   "Consumer Staples",
+   -1.2
+  ],
+  [
+   "Financials",
+   -1.6
+  ],
+  [
+   "Industrials",
+   -1.8
+  ],
+  [
+   "Energy",
+   -2.08
+  ],
+  [
+   "Materials",
+   -2.19
+  ],
+  [
+   "Consumer Discretionary",
+   -2.48
+  ]
+ ],
+ "source": "Yahoo Finance closing prices, S&P 500 constituents"
+}

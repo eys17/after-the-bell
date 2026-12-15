@@ -1,0 +1,125 @@
+{
+ "brand": "After the Bell",
+ "date": "2026-12-15",
+ "date_label": "Tue 15 Dec 2026",
+ "headline": "Rate fears sink stocks, Oracle soars",
+ "headline_em": "Oracle",
+ "context": "Every sector fell after a Fed official said more rate rises are likely next year and wholesale inflation stayed sticky. Nvidia hit a 52-week low.",
+ "spx_close": 6893.46,
+ "spx_chg": -1.3,
+ "other_indices": {
+  "Nasdaq": {
+   "close": 23106.43,
+   "chg": -0.87
+  },
+  "Dow": {
+   "close": 47713.51,
+   "chg": -1.62
+  }
+ },
+ "breadth_up": 77,
+ "breadth_down": 426,
+ "winners": [
+  {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "chg": 9.86,
+   "why": "Results beat forecasts: profit of $2.04 a share vs $1.89 expected, and cloud infrastructure sales up 146%."
+  },
+  {
+   "ticker": "DDOG",
+   "name": "Datadog",
+   "chg": 6.27,
+   "why": "No company news. Software stocks bounced back for a second day. Okta and Rubrik rose too."
+  },
+  {
+   "ticker": "OKTA",
+   "name": "Okta, Inc.",
+   "chg": 5.2,
+   "why": "No company news. Rose alongside other software names such as Datadog and Rubrik."
+  }
+ ],
+ "losers": [
+  {
+   "ticker": "AZO",
+   "name": "AutoZone",
+   "chg": -5.7,
+   "why": "No company news. Car parts sellers fell together, with O'Reilly and Dorman also lower."
+  },
+  {
+   "ticker": "JKHY",
+   "name": "Jack Henry & Associates",
+   "chg": -5.36,
+   "why": "Barclays downgraded the stock, citing growing cyber-security worries at the small banks it serves."
+  },
+  {
+   "ticker": "ULTA",
+   "name": "Ulta Beauty",
+   "chg": -5.12,
+   "why": "No company news. Shops and other consumer stocks had the worst day of any sector."
+  }
+ ],
+ "sectors": [
+  [
+   "Real Estate",
+   -0.72
+  ],
+  [
+   "Tech",
+   -0.88
+  ],
+  [
+   "Communication",
+   -0.88
+  ],
+  [
+   "Utilities",
+   -0.97
+  ],
+  [
+   "Health Care",
+   -1.16
+  ],
+  [
+   "Consumer Staples",
+   -1.2
+  ],
+  [
+   "Financials",
+   -1.6
+  ],
+  [
+   "Industrials",
+   -1.8
+  ],
+  [
+   "Energy",
+   -2.08
+  ],
+  [
+   "Materials",
+   -2.19
+  ],
+  [
+   "Consumer Discr.",
+   -2.48
+  ]
+ ],
+ "sector_note": "Median move of stocks in each S&P 500 sector",
+ "chart_title": "All 11 sectors fell, property least",
+ "watch": [
+  {
+   "when": "Wed",
+   "title": "Retail sales",
+   "text": "November figures: a read on shoppers going into the holidays.",
+   "source": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
+  },
+  {
+   "when": "Thu",
+   "title": "Micron and Nike results",
+   "text": "After the close. AI memory-chip demand and shoppers' appetite in one evening.",
+   "source": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+  }
+ ],
+ "question": "Is Oracle's cloud boom enough to calm worries about AI spending?"
+}

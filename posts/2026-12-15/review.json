@@ -1,0 +1,6 @@
+{
+  "verdict": "PASS",
+  "gates": {"reasons": "PASS", "story": "PASS", "watch": "PASS", "no_advice": "PASS", "fair": "PASS", "looks": "PASS"},
+  "fixes": [],
+  "notes": "All 6 reasons check out: ORCL $2.04 vs $1.89 EPS (Yahoo, Mon after-close report) and cloud infrastructure +146% (Fool). DDOG: no news, second-day software rebound (Yahoo); Okta +5.2% and Rubrik +7.3% (Unusual Whales). AZO: no news, Dorman and O'Reilly also down (GuruFocus). JKHY: Barclays cut to Equal Weight citing cyber risk at small banks (GuruFocus). ULTA: no single news item (Quiver; only an insider-sale filing). Story: Williams said further tightening likely next year, core PPI rose 0.4% vs 0.2% expected, every sector fund fell, Nvidia hit a 52-week low (TheStreet, Yahoo, Unusual Whales). Watch: retail sales Wed Dec 16, Micron and Nike Thu Dec 17 after the close (mlq.ai, FXEmpire). Slides are clean."
+}

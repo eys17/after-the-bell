@@ -1,0 +1,19 @@
+{
+  "headline": "Rate fears sink stocks, Oracle soars",
+  "headline_em": "Oracle",
+  "context": "Every sector fell after a Fed official said more rate rises are likely next year and wholesale inflation stayed sticky. Nvidia hit a 52-week low.",
+  "chart_title": "All 11 sectors fell, property least",
+  "why": {
+    "ORCL": {"text": "Results beat forecasts: profit of $2.04 a share vs $1.89 expected, and cloud infrastructure sales up 146%.", "sources": ["https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html", "https://www.fool.com/investing/2026/12/15/why-oracle-stock-is-up-today/"]},
+    "DDOG": {"text": "No company news. Software stocks bounced back for a second day. Okta and Rubrik rose too.", "sources": ["https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html", "https://unusualwhales.com/news/datadog-stock-rises-midday-trading-2026-12-15"]},
+    "OKTA": {"text": "No company news. Rose alongside other software names such as Datadog and Rubrik.", "sources": ["https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"]},
+    "AZO": {"text": "No company news. Car parts sellers fell together, with O'Reilly and Dorman also lower.", "sources": ["https://www.gurufocus.com/news/9257788/dorman-dorm-stock-falls-48-today-as-auto-parts-peers-slide"]},
+    "JKHY": {"text": "Barclays downgraded the stock, citing growing cyber-security worries at the small banks it serves.", "sources": ["https://www.gurufocus.com/news/9257608/jack-henry-stocks-fall-404-after-barclays-downgrade-on-community-bank-cyber-risks", "https://www.marketbeat.com/instant-alerts/analyst-jack-henry-associates-nasdaq-jkhy-downgraded-by-barclays-to-equal-weight-2026-12-15/"]},
+    "ULTA": {"text": "No company news. Shops and other consumer stocks had the worst day of any sector.", "sources": ["https://www.quiverquant.com/news/Ulta+Beauty+slips+as+investors+digest+recent+gains,+insider+sale+filing,+and+a+weaker+market+backdrop"]}
+  },
+  "watch": [
+    {"when": "Wed", "title": "Retail sales", "text": "November figures: a read on shoppers going into the holidays.", "source": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"},
+    {"when": "Thu", "title": "Micron and Nike results", "text": "After the close. AI memory-chip demand and shoppers' appetite in one evening.", "source": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"}
+  ],
+  "question": "Is Oracle's cloud boom enough to calm worries about AI spending?"
+}
